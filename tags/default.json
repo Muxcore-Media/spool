@@ -1,0 +1,77 @@
+{
+  "name": "default",
+  "description": "The official MuxCore starter setup. Includes admin UI, REST API, local auth, SQLite database, Redis cache, health monitoring, rate limiting, cron scheduler, encryption, secrets management, and the workflow engine.",
+  "version": "2.0.0",
+  "modules": [
+    {
+      "repo": "https://github.com/Muxcore-Media/admin-ui",
+      "version": "v0.1.0",
+      "required": true
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/api-rest",
+      "version": "v1.0.0",
+      "required": true
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/auth-local",
+      "version": "v0.1.0",
+      "required": true
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/cache-redis",
+      "version": "v0.1.0",
+      "required": true
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/database-sqlite",
+      "version": "v0.1.0",
+      "required": true
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/encryption-aesgcm",
+      "version": "v0.1.0",
+      "required": true
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/secrets-file",
+      "version": "v0.1.0",
+      "required": true
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/health-monitor",
+      "version": "v0.1.0",
+      "required": true
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/ratelimit-tokenbucket",
+      "version": "v0.1.0",
+      "required": true
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/tracing-otlp",
+      "version": "v0.1.0",
+      "required": false
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/scheduler-cron",
+      "version": "v0.1.0",
+      "required": false
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/workflow-tapestry",
+      "version": "v0.1.0",
+      "required": false
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/feature-flags-file",
+      "version": "v0.1.0",
+      "required": false
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/notification-default",
+      "version": "v0.1.0",
+      "required": false
+    }
+  ]
+}

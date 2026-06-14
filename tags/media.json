@@ -1,0 +1,32 @@
+{
+  "name": "media",
+  "description": "Media management pipeline: metadata providers, media libraries, automation, and media server integration.",
+  "version": "2.0.0",
+  "modules": [
+    {
+      "repo": "https://github.com/Muxcore-Media/metadata-tmdb",
+      "version": "v0.1.0",
+      "required": true
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/media-movies",
+      "version": "v0.1.0",
+      "required": true
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/media-tvshows",
+      "version": "v0.1.0",
+      "required": false
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/media-automation",
+      "version": "v0.1.0",
+      "required": false
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/jellyfin",
+      "version": "v1.0.0",
+      "required": false
+    }
+  ]
+}
