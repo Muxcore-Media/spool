@@ -5,7 +5,7 @@
 **Do not open a public issue.** Disclose security vulnerabilities privately via
 GitHub's built-in vulnerability reporting:
 
-1. Go to the [Security Advisories](https://github.com/Muxcore-Media/marketplace-catalog/security/advisories) tab
+1. Go to the [Security Advisories](https://github.com/Muxcore-Media/spool/security/advisories) tab
 2. Click **New draft security advisory**
 3. Fill in the affected versions, severity, and a clear description with reproduction steps
 
@@ -14,29 +14,27 @@ keep you informed of progress and coordinate a disclosure timeline.
 
 ### What to Include
 
-- Affected component and version
-- Steps to reproduce, ideally as a minimal Go test case or `curl` one-liner
-- Impact (data exposure, privilege escalation, denial of service, remote code execution)
+- Affected catalog entry, tag, or version pin
+- Steps to reproduce (e.g. which tag/module URL is wrong or unsafe)
+- Impact (malicious module install, privilege escalation via a listed module, supply-chain substitution)
 - Whether you plan to disclose publicly and your preferred timeline
 
 ## Scope
 
 ### In Scope
 
-- **Module logic** — bugs that affect the module's security boundary
-- **API surface** — authentication bypass, authorization flaws, injection
-- **Data handling** — leaks, unsafe serialization, missing validation
-- **External integrations** — unsafe handling of third-party inputs or credentials
-- **Configuration defaults** — insecure-by-default settings
+- **Catalog entries** — wrong, spoofed, or malicious module repo URLs or version pins
+- **Tag presets** — tags that omit or replace security-critical modules without disclosure
+- **Supply chain** — unexpected swaps of official Muxcore-Media modules for untrusted forks
+- **Documentation** — security guidance in this repo that would lead operators to an unsafe setup
 
 ### Out of Scope
 
 - Issues in MuxCore core fabric (report those to the [core repo](https://github.com/Muxcore-Media/core/security/advisories))
-- Issues in other MuxCore modules (report to the respective module repo)
+- Bugs inside an individual module (report to that module's repo)
 - Infrastructure not controlled by MuxCore (user's reverse proxy, firewall, host OS)
-- DoS via resource exhaustion on unauthenticated endpoints
 - Social engineering, phishing, or physical attacks
-- Vulnerabilities in dependencies with no upstream patch available
+- Vulnerabilities in dependencies of listed modules with no upstream patch available
 
 ## Disclosure Policy
 
@@ -50,17 +48,14 @@ to patch before going public.
 
 ## Security Model
 
-MuxCore's security boundary is **between modules, not inside them**. Core provides
-the fabric — event bus, registry, lifecycle — and each module runs with the
-capabilities it declared. This module's attack surface:
+This repository is a **catalog**, not a running service. Its attack surface is the set of
+module URLs and version pins operators will fetch and run:
 
-- **Module → Core**: can this module escape its declared capabilities?
-- **Module → Module**: can this module intercept or forge events bound for another?
-- **Network → API**: can an unauthenticated caller reach a protected endpoint?
+- **Catalog → Operator**: does an entry point at a malicious or unexpected repo?
+- **Tag → Runtime**: does a preset drop auth, rate limiting, or other security modules?
+- **Third-party spool**: see below — untrusted spools can redefine the entire module set
 
-When reporting, frame issues against these boundaries. A bug in business logic
-that stays within this module's own capabilities is a regular bug, not a
-security vulnerability.
+Bugs inside a listed module belong in that module's security process, not here.
 
 
 ## Third-Party Spool Security

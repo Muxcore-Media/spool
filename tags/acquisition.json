@@ -1,0 +1,27 @@
+{
+  "name": "acquisition",
+  "description": "Media acquisition chain: native torrent downloader, Pirate Bay indexer, media scanner, and root-folder catalog.",
+  "version": "2.1.0",
+  "modules": [
+    {
+      "repo": "https://github.com/Muxcore-Media/downloader-native-torrent",
+      "version": "v0.2.0",
+      "required": true
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/indexer-piratebay",
+      "version": "v0.1.0",
+      "required": true
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/media-scanner",
+      "version": "v0.1.0",
+      "required": true
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/media-root-folders",
+      "version": "v0.1.0",
+      "required": true
+    }
+  ]
+}
