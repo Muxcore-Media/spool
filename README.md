@@ -18,14 +18,22 @@ muxcored --tag default
 
 # Use a minimal preset
 muxcored --tag minimal
+
+# Media libraries + optional acquisition chain
+muxcored --tag media
+
+# Strict acquisition chain only
+muxcored --tag acquisition
 ```
 
 ### Available Tags
 
 | Tag | Description |
 |-----|-------------|
-| `default` | Admin UI, REST API, local auth, memory cache, health monitoring, rate limiting, cron scheduler, workflow engine |
-| `minimal` | Bare essentials: admin UI, REST API, local auth, memory cache, health monitoring |
+| `default` | Admin UI, REST API, local auth, SQLite, Redis cache, call/publish policy defaults, encryption, secrets, health monitoring, rate limiting, cron scheduler, tapestry workflow |
+| `minimal` | Bare essentials: admin UI, REST API, local auth, SQLite, encryption, secrets, health monitoring |
+| `media` | TMDB metadata, movie/TV libraries, automation, call/publish policies, optional acquisition chain and Jellyfin |
+| `acquisition` | Native torrent downloader, Pirate Bay indexer, media scanner, root folders (all required) |
 
 ### Tag Definition Format
 
@@ -35,11 +43,11 @@ Tags live in `tags/<name>.json`:
 {
   "name": "default",
   "description": "The official MuxCore starter setup",
-  "version": "1.0.0",
+  "version": "2.1.0",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
-      "version": "v1.0.0",
+      "version": "v0.1.0",
       "required": true
     }
   ]
@@ -98,7 +106,7 @@ If your module uses contract repos that are not from the `Muxcore-Media` GitHub 
 
 MuxCore uses Go's nominal type system for compile-time safety. Two interfaces with identical method sets but different package paths (e.g., `github.com/my-org/contracts-downloader.Downloader` vs `github.com/Muxcore-Media/contracts-downloader.Downloader`) are different types in Go.
 
-When the spool imports a module with non-canonical contracts:
+When MuxCore tooling reconciles a module with non-canonical contracts:
 
 1. The reconciler (`contracts-reconciler`) fetches both the third-party contract repo and the canonical Muxcore-Media equivalent
 2. It parses both Go source files and extracts interface method signatures via AST

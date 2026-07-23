@@ -1,6 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
+  "version": "2.1.0",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -18,19 +19,9 @@
       "version": "v0.1.0"
     },
     {
-      "repo": "https://github.com/Muxcore-Media/audit-logger",
-      "name": "audit-logger",
-      "version": "v1.0.0"
-    },
-    {
       "repo": "https://github.com/Muxcore-Media/backup-local",
       "name": "backup-local",
       "version": "v0.1.0"
-    },
-    {
-      "repo": "https://github.com/Muxcore-Media/cache-memory",
-      "name": "cache-memory",
-      "version": "v1.0.0"
     },
     {
       "repo": "https://github.com/Muxcore-Media/cache-redis",
@@ -58,11 +49,6 @@
       "version": "v0.1.0"
     },
     {
-      "repo": "https://github.com/Muxcore-Media/database-postgres",
-      "name": "database-postgres",
-      "version": "v1.0.0"
-    },
-    {
       "repo": "https://github.com/Muxcore-Media/database-sqlite",
       "name": "database-sqlite",
       "version": "v0.1.0"
@@ -73,14 +59,14 @@
       "version": "v0.1.0"
     },
     {
+      "repo": "https://github.com/Muxcore-Media/downloader-native-torrent",
+      "name": "downloader-native-torrent",
+      "version": "v0.2.0"
+    },
+    {
       "repo": "https://github.com/Muxcore-Media/encryption-aesgcm",
       "name": "encryption-aesgcm",
       "version": "v0.1.0"
-    },
-    {
-      "repo": "https://github.com/Muxcore-Media/eventbus-nats",
-      "name": "eventbus-nats",
-      "version": "v1.0.0"
     },
     {
       "repo": "https://github.com/Muxcore-Media/executor-shell",
@@ -98,14 +84,19 @@
       "version": "v0.1.0"
     },
     {
-      "repo": "https://github.com/Muxcore-Media/input-validate-jsonschema",
-      "name": "input-validate-jsonschema",
+      "repo": "https://github.com/Muxcore-Media/indexer-piratebay",
+      "name": "indexer-piratebay",
       "version": "v0.1.0"
     },
     {
       "repo": "https://github.com/Muxcore-Media/jellyfin",
       "name": "jellyfin",
-      "version": "v1.0.0"
+      "version": "v0.1.0"
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/input-validate-jsonschema",
+      "name": "input-validate-jsonschema",
+      "version": "v0.1.0"
     },
     {
       "repo": "https://github.com/Muxcore-Media/logging-file",
@@ -118,18 +109,18 @@
       "version": "v0.1.0"
     },
     {
-      "repo": "https://github.com/Muxcore-Media/media-library",
-      "name": "media-library",
-      "version": "v1.0.0"
-    },
-    {
-      "repo": "https://github.com/Muxcore-Media/media-manager-movies",
-      "name": "media-manager-movies",
-      "version": "v1.0.0"
-    },
-    {
       "repo": "https://github.com/Muxcore-Media/media-movies",
       "name": "media-movies",
+      "version": "v0.1.0"
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/media-root-folders",
+      "name": "media-root-folders",
+      "version": "v0.1.0"
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/media-scanner",
+      "name": "media-scanner",
       "version": "v0.1.0"
     },
     {
@@ -151,16 +142,6 @@
       "repo": "https://github.com/Muxcore-Media/notification-default",
       "name": "notification-default",
       "version": "v0.1.0"
-    },
-    {
-      "repo": "https://github.com/Muxcore-Media/notifier-discord",
-      "name": "notifier-discord",
-      "version": "v1.0.0"
-    },
-    {
-      "repo": "https://github.com/Muxcore-Media/prometheus-metrics",
-      "name": "prometheus-metrics",
-      "version": "v1.0.0"
     },
     {
       "repo": "https://github.com/Muxcore-Media/publish-policy-default",
@@ -193,19 +174,9 @@
       "version": "v0.1.0"
     },
     {
-      "repo": "https://github.com/Muxcore-Media/storage-tiering",
-      "name": "storage-tiering",
-      "version": "v1.0.0"
-    },
-    {
       "repo": "https://github.com/Muxcore-Media/tracing-otlp",
       "name": "tracing-otlp",
       "version": "v0.1.0"
-    },
-    {
-      "repo": "https://github.com/Muxcore-Media/worker-pool",
-      "name": "worker-pool",
-      "version": "v1.0.0"
     },
     {
       "repo": "https://github.com/Muxcore-Media/worker-pool-memory",
@@ -213,15 +184,9 @@
       "version": "v0.1.0"
     },
     {
-      "repo": "https://github.com/Muxcore-Media/workflow-engine",
-      "name": "workflow-engine",
-      "version": "v1.0.0"
-    },
-    {
       "repo": "https://github.com/Muxcore-Media/workflow-tapestry",
       "name": "workflow-tapestry",
       "version": "v0.1.0"
     }
-  ],
-  "version": "2.0.0"
+  ]
 }
