@@ -55,7 +55,7 @@
     },
     {
       "repo": "https://github.com/Muxcore-Media/jellyfin",
-      "version": "v0.1.0",
+      "version": "v0.2.0",
       "required": false
     }
   ]

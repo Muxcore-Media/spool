@@ -91,7 +91,7 @@
     {
       "repo": "https://github.com/Muxcore-Media/jellyfin",
       "name": "jellyfin",
-      "version": "v0.1.0"
+      "version": "v0.2.0"
     },
     {
       "repo": "https://github.com/Muxcore-Media/input-validate-jsonschema",
