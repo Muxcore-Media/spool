@@ -50,7 +50,7 @@
     },
     {
       "repo": "https://github.com/Muxcore-Media/health-monitor",
-      "version": "v0.1.0",
+      "version": "v0.1.2",
       "required": true
     },
     {
