@@ -1,7 +1,7 @@
 {
   "name": "media",
   "description": "Media management pipeline: metadata providers, request intake, media libraries, automation, call/publish policy defaults, and the acquisition chain (torrent downloader, Pirate Bay indexer, scanner, root folders).",
-  "version": "2.3.7",
+  "version": "2.3.9",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/call-policy-default",
@@ -35,7 +35,7 @@
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-automation",
-      "version": "v0.1.5",
+      "version": "v0.1.6",
       "required": false
     },
     {
