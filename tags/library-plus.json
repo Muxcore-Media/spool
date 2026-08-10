@@ -1,7 +1,7 @@
 {
   "name": "library-plus",
   "description": "Optional library expansion beyond movies/TV: music and books (required), plus comics and audiobooks when available. Not part of default/media — opt in with --tag library-plus. Pins match catalog.json published semver; for monorepo demos, load sibling workspace builds at the same versions.",
-  "version": "2.4.76",
+  "version": "2.4.77",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/media-music",
