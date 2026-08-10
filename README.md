@@ -41,6 +41,10 @@ muxcored --tag acquisition
 
 Preset tags (`default`, `minimal`) pin [`secrets-file`](https://github.com/Muxcore-Media/secrets-file) for local encrypted-file secrets. Catalog also lists [`secrets-vault`](https://github.com/Muxcore-Media/secrets-vault) (`v0.1.0`) for Vault/OpenBao, Infisical, AWS Secrets Manager, GCP Secret Manager, or Azure Key Vault. Swap the secrets module in a custom tag or host config — **never run both** (one `secrets` capability per mesh). `secrets-vault` does not embed a secrets server; point env at your existing provider.
 
+### Cache backends
+
+Preset tags that need a shared cache pin [`cache-redis`](https://github.com/Muxcore-Media/cache-redis). Catalog also lists [`cache-local`](https://github.com/Muxcore-Media/cache-local) (`v0.1.0`) for a **process-local** in-memory `CacheLayer` (`cache.local`, plus legacy `cache.memory` alias). Use `cache-local` only on single-node / ephemeral caches — not as a multi-host substitute for Redis.
+
 ### Tag Definition Format
 
 Tags live in `tags/<name>.json`:
