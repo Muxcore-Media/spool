@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.1.6",
+  "version": "2.1.7",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -33,7 +33,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/cache-redis",
       "name": "cache-redis",
-      "version": "v0.1.0"
+      "version": "v0.1.1",
+      "description": "Redis-backed cache (cache / cache.redis). Live CI against redis:7-alpine."
     },
     {
       "repo": "https://github.com/Muxcore-Media/call-policy-default",
