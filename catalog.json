@@ -189,7 +189,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/publish-policy-default",
       "name": "publish-policy-default",
-      "version": "v0.1.0"
+      "version": "v0.2.0",
+      "description": "Publish policy \u2014 payload/rate/capability/audit (v0.2.0)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/ratelimit-tokenbucket",
