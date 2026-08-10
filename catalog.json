@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.4.17",
+  "version": "2.4.18",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -168,7 +168,7 @@
     {
       "repo": "https://github.com/Muxcore-Media/media-tvshows",
       "name": "media-tvshows",
-      "version": "v0.1.7"
+      "version": "v0.1.8"
     },
     {
       "repo": "https://github.com/Muxcore-Media/metadata-tmdb",
