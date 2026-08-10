@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.4.57",
+  "version": "2.4.58",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -30,8 +30,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/backup-local",
       "name": "backup-local",
-      "version": "v0.1.1",
-      "description": "Local filesystem backup/restore + SettingsProvider."
+      "version": "v0.1.2",
+      "description": "Local backup + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/cache-local",
@@ -54,8 +54,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/circuitbreaker-simple",
       "name": "circuitbreaker-simple",
-      "version": "v0.1.3",
-      "description": "In-memory circuit breaker + SettingsProvider (threshold/cooldown)."
+      "version": "v0.1.4",
+      "description": "Circuit breaker + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/config-watcher",
@@ -66,14 +66,14 @@
     {
       "repo": "https://github.com/Muxcore-Media/data-redaction-pattern",
       "name": "data-redaction-pattern",
-      "version": "v0.1.3",
-      "description": "PII redaction with SettingsProvider (extra_keys)."
+      "version": "v0.1.4",
+      "description": "Data redaction + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/database-postgres",
       "name": "database-postgres",
-      "version": "v0.1.1",
-      "description": "PostgreSQL DatabaseProvider (pgx) + SettingsProvider (connection knobs)."
+      "version": "v0.1.2",
+      "description": "Postgres DatabaseProvider + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/database-sqlite",
@@ -84,8 +84,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/distributed-lock-sqlite",
       "name": "distributed-lock-sqlite",
-      "version": "v0.1.1",
-      "description": "SQLite distributed lock + SettingsProvider (db_path/sweep)."
+      "version": "v0.1.2",
+      "description": "SQLite distributed lock + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/encryption-aesgcm",
@@ -96,8 +96,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/executor-shell",
       "name": "executor-shell",
-      "version": "v0.1.3",
-      "description": "Shell executor with command allowlist + SettingsProvider."
+      "version": "v0.1.4",
+      "description": "Shell executor + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/feature-flags-file",
@@ -114,8 +114,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/input-validate-jsonschema",
       "name": "input-validate-jsonschema",
-      "version": "v0.1.1",
-      "description": "JSON Schema / regex input validation + SettingsProvider (data_dir)."
+      "version": "v0.1.2",
+      "description": "JSON Schema validator + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/jellyfin",
@@ -125,8 +125,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/logging-file",
       "name": "logging-file",
-      "version": "v0.1.1",
-      "description": "File JSONL logger with rotation + SettingsProvider."
+      "version": "v0.1.2",
+      "description": "File logging + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-automation",
@@ -148,7 +148,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/media-list-sync",
       "name": "media-list-sync",
-      "version": "v0.1.6"
+      "version": "v0.1.7",
+      "description": "Import list sync + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-movies",
@@ -183,7 +184,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/media-transcoder",
       "name": "media-transcoder",
-      "version": "v0.1.4"
+      "version": "v0.1.5",
+      "description": "FFmpeg transcoder + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-tvshows",
@@ -205,7 +207,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/notification-apprise",
       "name": "notification-apprise",
-      "version": "v0.1.4"
+      "version": "v0.1.5",
+      "description": "Apprise notifications + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/notification-default",
@@ -258,8 +261,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/spool-resolver-http",
       "name": "spool-resolver-http",
-      "version": "v0.1.3",
-      "description": "HTTPS spool tag resolver with SSRF allowlist + SettingsProvider."
+      "version": "v0.1.4",
+      "description": "HTTP spool resolver + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/tracing-otlp",
