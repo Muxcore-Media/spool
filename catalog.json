@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.4.54",
+  "version": "2.4.55",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -17,7 +17,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/auth-local",
       "name": "auth-local",
-      "version": "v0.1.4"
+      "version": "v0.1.5",
+      "description": "Local auth + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/auth-oidc",
@@ -76,7 +77,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/database-sqlite",
       "name": "database-sqlite",
-      "version": "v0.1.4"
+      "version": "v0.1.5",
+      "description": "SQLite DatabaseProvider + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/distributed-lock-sqlite",
@@ -87,7 +89,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/encryption-aesgcm",
       "name": "encryption-aesgcm",
-      "version": "v0.2.5"
+      "version": "v0.2.6",
+      "description": "AES-GCM encryption + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/executor-shell",
@@ -104,7 +107,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/health-monitor",
       "name": "health-monitor",
-      "version": "v0.1.4"
+      "version": "v0.1.5",
+      "description": "Health monitor + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/input-validate-jsonschema",
@@ -224,7 +228,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/secrets-file",
       "name": "secrets-file",
-      "version": "v0.1.5"
+      "version": "v0.1.6",
+      "description": "Secrets file store + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/secrets-vault",
