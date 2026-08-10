@@ -56,11 +56,16 @@ def check_catalog(cat: dict) -> list[dict]:
     return mods
 
 
-def check_tag(path: Path, catalog_repos: set[str]) -> None:
+def check_tag(path: Path, catalog_by_repo: dict[str, str], catalog_version: str) -> None:
     tag = load(path)
     for key in ("name", "description", "version", "modules"):
         if key not in tag:
             fail(f"{path.name}: missing {key}")
+    if tag["version"] != catalog_version:
+        fail(
+            f"{path.name}: version {tag['version']!r} must match catalog.json "
+            f"version {catalog_version!r}"
+        )
     seen: set[str] = set()
     for i, m in enumerate(tag["modules"]):
         for key in ("repo", "version"):
@@ -69,8 +74,14 @@ def check_tag(path: Path, catalog_repos: set[str]) -> None:
         if m["repo"] in seen:
             fail(f"{path.name}: duplicate repo {m['repo']}")
         seen.add(m["repo"])
-        if m["repo"] not in catalog_repos:
+        if m["repo"] not in catalog_by_repo:
             fail(f"{path.name}: {m['repo']} not in catalog.json")
+        want = catalog_by_repo[m["repo"]]
+        if m["version"] != want:
+            slug = m["repo"].rstrip("/").rsplit("/", 1)[-1]
+            fail(
+                f"{path.name}: {slug} pin {m['version']!r} != catalog {want!r}"
+            )
         if "required" in m and not isinstance(m["required"], bool):
             fail(f"{path.name}: required must be bool")
 
