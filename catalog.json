@@ -39,7 +39,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/call-policy-default",
       "name": "call-policy-default",
-      "version": "v0.1.0"
+      "version": "v0.2.0",
+      "description": "Call policy \u2014 rate limits, time windows, groups (v0.2.0)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/contracts-downloader",
