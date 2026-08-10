@@ -1,16 +1,16 @@
 {
   "name": "media",
   "description": "Media management pipeline: metadata providers, request intake, media libraries, automation, call/publish policy defaults, scanner, root folders, and Jellyfin bridge.",
-  "version": "2.4.24",
+  "version": "2.4.46",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/call-policy-default",
-      "version": "v0.3.1",
+      "version": "v0.3.2",
       "required": true
     },
     {
       "repo": "https://github.com/Muxcore-Media/publish-policy-default",
-      "version": "v0.2.0",
+      "version": "v0.2.1",
       "required": true
     },
     {
@@ -20,17 +20,17 @@
     },
     {
       "repo": "https://github.com/Muxcore-Media/request-media",
-      "version": "v0.2.5",
+      "version": "v0.2.6",
       "required": false
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-movies",
-      "version": "v0.1.7",
+      "version": "v0.1.8",
       "required": true
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-tvshows",
-      "version": "v0.1.7",
+      "version": "v0.1.8",
       "required": false
     },
     {
@@ -40,12 +40,12 @@
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-scanner",
-      "version": "v0.1.7",
+      "version": "v0.1.8",
       "required": false
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-root-folders",
-      "version": "v0.1.4",
+      "version": "v0.1.5",
       "required": false
     },
     {
