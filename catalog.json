@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.4.56",
+  "version": "2.4.57",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -136,12 +136,14 @@
     {
       "repo": "https://github.com/Muxcore-Media/media-custom-formats",
       "name": "media-custom-formats",
-      "version": "v0.1.5"
+      "version": "v0.1.6",
+      "description": "Custom formats scoring + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-ffprobe",
       "name": "media-ffprobe",
-      "version": "v0.1.7"
+      "version": "v0.1.8",
+      "description": "ffprobe analyzer + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-list-sync",
@@ -151,27 +153,32 @@
     {
       "repo": "https://github.com/Muxcore-Media/media-movies",
       "name": "media-movies",
-      "version": "v0.1.8"
+      "version": "v0.1.9",
+      "description": "Movie library + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-rename",
       "name": "media-rename",
-      "version": "v0.2.5"
+      "version": "v0.2.6",
+      "description": "Renamer + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-root-folders",
       "name": "media-root-folders",
-      "version": "v0.1.5"
+      "version": "v0.1.6",
+      "description": "Root folders + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-scanner",
       "name": "media-scanner",
-      "version": "v0.1.8"
+      "version": "v0.1.9",
+      "description": "Library scanner + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-subtitles",
       "name": "media-subtitles",
-      "version": "v0.4.7"
+      "version": "v0.4.8",
+      "description": "Subtitles + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-transcoder",
@@ -181,7 +188,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/media-tvshows",
       "name": "media-tvshows",
-      "version": "v0.1.8"
+      "version": "v0.1.9",
+      "description": "TV library + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/metadata-tmdb",
@@ -220,7 +228,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/request-media",
       "name": "request-media",
-      "version": "v0.2.6"
+      "version": "v0.2.7",
+      "description": "Media requests + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/scheduler-cron",
