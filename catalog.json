@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.3.0",
+  "version": "2.3.1",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -90,7 +90,7 @@
     {
       "repo": "https://github.com/Muxcore-Media/downloader-native-torrent",
       "name": "downloader-native-torrent",
-      "version": "v0.2.3"
+      "version": "v0.2.4"
     },
     {
       "repo": "https://github.com/Muxcore-Media/encryption-aesgcm",
@@ -116,7 +116,7 @@
     {
       "repo": "https://github.com/Muxcore-Media/indexer-piratebay",
       "name": "indexer-piratebay",
-      "version": "v0.1.3"
+      "version": "v0.1.4"
     },
     {
       "repo": "https://github.com/Muxcore-Media/indexer-torznab",
@@ -132,7 +132,7 @@
     {
       "repo": "https://github.com/Muxcore-Media/jellyfin",
       "name": "jellyfin",
-      "version": "v0.2.2"
+      "version": "v0.2.3"
     },
     {
       "repo": "https://github.com/Muxcore-Media/logging-file",
@@ -143,7 +143,7 @@
     {
       "repo": "https://github.com/Muxcore-Media/media-automation",
       "name": "media-automation",
-      "version": "v0.1.4"
+      "version": "v0.1.5"
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-custom-formats",
@@ -198,7 +198,7 @@
     {
       "repo": "https://github.com/Muxcore-Media/metadata-tmdb",
       "name": "metadata-tmdb",
-      "version": "v0.1.2"
+      "version": "v0.1.3"
     },
     {
       "repo": "https://github.com/Muxcore-Media/metrics-prometheus",
