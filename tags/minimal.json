@@ -1,7 +1,7 @@
 {
   "name": "minimal",
   "description": "Bare essentials: admin UI, REST API, local auth, SQLite database, encryption, secrets, and health monitoring.",
-  "version": "2.4.55",
+  "version": "2.4.56",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -10,7 +10,7 @@
     },
     {
       "repo": "https://github.com/Muxcore-Media/api-rest",
-      "version": "v0.1.5",
+      "version": "v0.1.6",
       "required": true
     },
     {
