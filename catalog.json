@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.3.12",
+  "version": "2.4.0",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -55,16 +55,6 @@
       "description": "config.watcher: WatchChanges stream + ReportModuleChange fan-out."
     },
     {
-      "repo": "https://github.com/Muxcore-Media/contracts-downloader",
-      "name": "contracts-downloader",
-      "version": "v0.1.0"
-    },
-    {
-      "repo": "https://github.com/Muxcore-Media/contracts-indexer",
-      "name": "contracts-indexer",
-      "version": "v0.1.0"
-    },
-    {
       "repo": "https://github.com/Muxcore-Media/data-redaction-pattern",
       "name": "data-redaction-pattern",
       "version": "v0.1.1",
@@ -88,11 +78,6 @@
       "description": "SQLite DistributedLockProvider \u2014 single-node preferred; shared-volume/multi-writer unsupported (see module COMPATIBILITY)."
     },
     {
-      "repo": "https://github.com/Muxcore-Media/downloader-native-torrent",
-      "name": "downloader-native-torrent",
-      "version": "v0.2.4"
-    },
-    {
       "repo": "https://github.com/Muxcore-Media/encryption-aesgcm",
       "name": "encryption-aesgcm",
       "version": "v0.2.3"
@@ -112,16 +97,6 @@
       "repo": "https://github.com/Muxcore-Media/health-monitor",
       "name": "health-monitor",
       "version": "v0.1.2"
-    },
-    {
-      "repo": "https://github.com/Muxcore-Media/indexer-piratebay",
-      "name": "indexer-piratebay",
-      "version": "v0.1.4"
-    },
-    {
-      "repo": "https://github.com/Muxcore-Media/indexer-torznab",
-      "name": "indexer-torznab",
-      "version": "v0.1.0"
     },
     {
       "repo": "https://github.com/Muxcore-Media/input-validate-jsonschema",
