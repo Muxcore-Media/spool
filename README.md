@@ -19,11 +19,14 @@ muxcored --tag default
 # Use a minimal preset
 muxcored --tag minimal
 
-# Media libraries + scanner / roots
+# Media libraries + scanner / roots (fixture-friendly)
 muxcored --tag media
 
-# Library ingest helpers
+# Fixture-first library ingest (no live indexer)
 muxcored --tag acquisition
+
+# Optional music/books (+ comics/audiobooks) libraries — not in default/media
+muxcored --tag library-plus
 ```
 
 ### Available Tags
@@ -33,13 +36,79 @@ muxcored --tag acquisition
 | `default` | Admin UI, REST API, local auth, SQLite, Redis cache, call/publish policy defaults, encryption, secrets, health monitoring, rate limiting, cron scheduler, tapestry workflow |
 | `minimal` | Bare essentials: admin UI, REST API, local auth, SQLite, encryption, secrets, health monitoring |
 | `media` | TMDB metadata, movie/TV libraries, automation, call/publish policies, scanner, roots, Jellyfin |
-| `acquisition` | Media scanner, root folders, optional list sync |
+| `acquisition` | Fixture-first ingest: scanner, root folders, optional list sync — **no** Pirate Bay / Torznab pin |
+| `library-plus` | Optional: `media-music` + `media-books` (required), `media-comics` + `media-audiobooks` (optional) — not part of `default`/`media` |
+| `workflow` | Optional: `workflow-tapestry` DAG engine — also listed optional on `default`; opt in with `--tag workflow` |
+| `secrets-vault` | Optional: swap to [`secrets-vault`](https://github.com/Muxcore-Media/secrets-vault) (Vault/OpenBao / cloud mocks for CI) — **not** default; do not combine with `secrets-file` |
+
+Every module entry in a tag pins an explicit published semver (`vX.Y.Z`) that must match `catalog.json`. Floating `latest` is rejected by validation.
 
 `worker-pool-memory` remains in `catalog.json` but is **deprecated** (prefer core’s built-in worker pool).
 
+### Fixture-first acquisition
+
+Laptop demos and product gates use **fixture / offline** acquisition — not live pirate indexers or BitTorrent swarms.
+
+- **`acquisition`** pins only library ingest helpers (`media-scanner`, `media-root-folders`, optional `media-list-sync`). It does **not** require `indexer-piratebay`, Torznab, or a live downloader.
+- **`media`** adds libraries, automation, and metadata. It also omits live indexer defaults.
+- Pair either tag with the installer / `_mvp` default `DOWNLOADER_ENGINE=fixture` when you need a completed download without a swarm.
+- Leave `PIRATEBAY_API_BASE` / Torznab URLs unset. Operators who want live indexers must opt in outside these presets (and keep that path out of CI/smoke gates).
+
+```bash
+export DOWNLOADER_ENGINE=fixture   # installer / _mvp default
+muxcored --tag acquisition         # ingest helpers only
+# or:
+muxcored --tag media               # libraries + automation, still no live indexer pin
+```
+
+### Optional `library-plus`
+
+Music, books, comics, and audiobook managers stay **out of** `default` / `media` so laptop movie/TV demos stay lean. Pull them explicitly:
+
+```bash
+muxcored --tag library-plus
+```
+
+| Module | Pin | Role in tag |
+|--------|-----|-------------|
+| [`media-music`](https://github.com/Muxcore-Media/media-music) | `v0.1.0` (catalog) | required |
+| [`media-books`](https://github.com/Muxcore-Media/media-books) | `v0.1.0` (catalog) | required |
+| [`media-comics`](https://github.com/Muxcore-Media/media-comics) | `v0.1.0` (catalog) | optional (`required: false`) |
+| [`media-audiobooks`](https://github.com/Muxcore-Media/media-audiobooks) | `v0.1.0` (catalog) | optional (`required: false`) |
+
+Pins are the published catalog semver tags. For MuxCore monorepo / workspace demos, you may load the sibling checkouts under `media-music/`, `media-books/`, `media-comics/`, and `media-audiobooks/` at those same versions instead of fetching GitHub release artifacts — keep pin strings aligned with `catalog.json` so `scripts/validate.py` stays green.
+
+### Optional `workflow`
+
+```bash
+muxcored --tag workflow
+```
+
+Loads [`workflow-tapestry`](https://github.com/Muxcore-Media/workflow-tapestry) (`v0.1.6`). Also present as `required: false` on the `default` tag.
+
+### Optional `secrets-vault`
+
+Default / `minimal` keep [`secrets-file`](https://github.com/Muxcore-Media/secrets-file). Swap to Vault/OpenBao (or other backends) with:
+
+```bash
+muxcored --tag secrets-vault
+```
+
+Do **not** combine with `secrets-file` in the same mesh. Local OpenBao Docker smoke lives in the `secrets-vault` repo (`deploy/run-openbao-smoke.sh`).
+
+### Schema validation
+
+`scripts/validate.py` checks `catalog.json` and `tags/*.json` (required fields, unique repos, semver pins matching the catalog, and no live indexer peers in curated tags). CI runs it on **self-hosted** runners:
+
+```bash
+SKIP_REMOTE=1 python3 scripts/validate.py
+```
+
+Omit `SKIP_REMOTE` (or leave it unset) to also warn when catalog pins are missing as GitHub release tags.
+
 ### Secrets backends
 
-Preset tags (`default`, `minimal`) pin [`secrets-file`](https://github.com/Muxcore-Media/secrets-file) for local encrypted-file secrets. Catalog also lists [`secrets-vault`](https://github.com/Muxcore-Media/secrets-vault) (`v0.1.0`) for Vault/OpenBao, Infisical, AWS Secrets Manager, GCP Secret Manager, or Azure Key Vault. Swap the secrets module in a custom tag or host config — **never run both** (one `secrets` capability per mesh). `secrets-vault` does not embed a secrets server; point env at your existing provider.
+Preset tags (`default`, `minimal`) pin [`secrets-file`](https://github.com/Muxcore-Media/secrets-file) for local encrypted-file secrets. Optional tag [`secrets-vault`](tags/secrets-vault.json) pins [`secrets-vault`](https://github.com/Muxcore-Media/secrets-vault) (`v0.1.1`) for Vault/OpenBao (local Docker smoke), Infisical, AWS Secrets Manager, GCP Secret Manager, or Azure Key Vault. **Not** part of default/minimal — opt in with `--tag secrets-vault`. Never run both secrets modules (one `secrets` capability per mesh). `secrets-vault` does not embed a secrets server; point env at OpenBao/Vault or your provider (cloud backends are mock-only in unit tests).
 
 ### Cache backends
 
