@@ -73,7 +73,7 @@
       "repo": "https://github.com/Muxcore-Media/database-postgres",
       "name": "database-postgres",
       "version": "v0.1.0",
-      "description": "PostgreSQL DatabaseProvider (pgx) — database / database.postgres."
+      "description": "PostgreSQL DatabaseProvider (pgx) \u2014 database / database.postgres."
     },
     {
       "repo": "https://github.com/Muxcore-Media/database-sqlite",
@@ -198,7 +198,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/scheduler-cron",
       "name": "scheduler-cron",
-      "version": "v0.1.0"
+      "version": "v0.1.1",
+      "description": "Cron scheduler \u2014 events/timeouts/one-shot/TZ (v0.1.1); durable store still open."
     },
     {
       "repo": "https://github.com/Muxcore-Media/secrets-file",
