@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.2.4",
+  "version": "2.2.5",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -54,7 +54,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/circuitbreaker-simple",
       "name": "circuitbreaker-simple",
-      "version": "v0.1.0"
+      "version": "v0.1.1",
+      "description": "In-memory circuit breaker (circuitbreaker / circuitbreaker.simple)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/config-watcher",
