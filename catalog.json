@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.1.3",
+  "version": "2.1.4",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -22,6 +22,12 @@
       "repo": "https://github.com/Muxcore-Media/backup-local",
       "name": "backup-local",
       "version": "v0.1.0"
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/cache-local",
+      "name": "cache-local",
+      "version": "v0.1.0",
+      "description": "Process-local in-memory CacheLayer (cache.local; legacy cache.memory alias). Prefer cache-redis for multi-host."
     },
     {
       "repo": "https://github.com/Muxcore-Media/cache-redis",
