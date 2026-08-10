@@ -35,6 +35,12 @@ muxcored --tag acquisition
 | `media` | TMDB metadata, movie/TV libraries, automation, call/publish policies, optional acquisition chain and Jellyfin |
 | `acquisition` | Native torrent downloader, Pirate Bay indexer, media scanner, root folders (all required) |
 
+`worker-pool-memory` remains in `catalog.json` but is **deprecated** (prefer core’s built-in worker pool).
+
+### Secrets backends
+
+Preset tags (`default`, `minimal`) pin [`secrets-file`](https://github.com/Muxcore-Media/secrets-file) for local encrypted-file secrets. Catalog also lists [`secrets-vault`](https://github.com/Muxcore-Media/secrets-vault) (`v0.1.0`) for Vault/OpenBao, Infisical, AWS Secrets Manager, GCP Secret Manager, or Azure Key Vault. Swap the secrets module in a custom tag or host config — **never run both** (one `secrets` capability per mesh). `secrets-vault` does not embed a secrets server; point env at your existing provider.
+
 ### Tag Definition Format
 
 Tags live in `tags/<name>.json`:
