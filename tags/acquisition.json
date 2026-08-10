@@ -1,11 +1,11 @@
 {
   "name": "acquisition",
   "description": "Library ingest helpers: media scanner, root-folder catalog, and optional list sync.",
-  "version": "2.4.11",
+  "version": "2.4.12",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/media-scanner",
-      "version": "v0.1.6",
+      "version": "v0.1.7",
       "required": true
     },
     {

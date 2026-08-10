@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.4.11",
+  "version": "2.4.12",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -153,7 +153,7 @@
     {
       "repo": "https://github.com/Muxcore-Media/media-scanner",
       "name": "media-scanner",
-      "version": "v0.1.6"
+      "version": "v0.1.7"
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-subtitles",
