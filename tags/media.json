@@ -1,66 +1,66 @@
 {
   "name": "media",
   "description": "Media management pipeline: metadata providers, request intake, media libraries, automation, call/publish policy defaults, and the acquisition chain (torrent downloader, Pirate Bay indexer, scanner, root folders).",
-  "version": "2.1.1",
+  "version": "2.3.0",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/call-policy-default",
-      "version": "v0.1.0",
+      "version": "v0.1.2",
       "required": true
     },
     {
       "repo": "https://github.com/Muxcore-Media/publish-policy-default",
-      "version": "v0.1.0",
+      "version": "v0.1.2",
       "required": true
     },
     {
       "repo": "https://github.com/Muxcore-Media/metadata-tmdb",
-      "version": "v0.1.1",
+      "version": "v0.1.2",
       "required": true
     },
     {
       "repo": "https://github.com/Muxcore-Media/request-media",
-      "version": "v0.2.0",
+      "version": "v0.2.3",
       "required": false
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-movies",
-      "version": "v0.1.0",
+      "version": "v0.1.2",
       "required": true
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-tvshows",
-      "version": "v0.1.0",
+      "version": "v0.1.2",
       "required": false
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-automation",
-      "version": "v0.1.0",
+      "version": "v0.1.4",
       "required": false
     },
     {
       "repo": "https://github.com/Muxcore-Media/downloader-native-torrent",
-      "version": "v0.2.0",
+      "version": "v0.2.3",
       "required": false
     },
     {
       "repo": "https://github.com/Muxcore-Media/indexer-piratebay",
-      "version": "v0.1.0",
+      "version": "v0.1.3",
       "required": false
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-scanner",
-      "version": "v0.1.0",
+      "version": "v0.1.2",
       "required": false
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-root-folders",
-      "version": "v0.1.0",
+      "version": "v0.1.2",
       "required": false
     },
     {
       "repo": "https://github.com/Muxcore-Media/jellyfin",
-      "version": "v0.2.0",
+      "version": "v0.2.2",
       "required": false
     }
   ]

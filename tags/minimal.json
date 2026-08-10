@@ -1,36 +1,36 @@
 {
   "name": "minimal",
   "description": "Bare essentials: admin UI, REST API, local auth, SQLite database, encryption, secrets, and health monitoring.",
-  "version": "2.1.0",
+  "version": "2.3.0",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
-      "version": "v0.1.0",
+      "version": "v0.1.6",
       "required": true
     },
     {
       "repo": "https://github.com/Muxcore-Media/api-rest",
-      "version": "v1.0.0",
+      "version": "v0.1.2",
       "required": true
     },
     {
       "repo": "https://github.com/Muxcore-Media/auth-local",
-      "version": "v0.1.0",
+      "version": "v0.1.2",
       "required": true
     },
     {
       "repo": "https://github.com/Muxcore-Media/database-sqlite",
-      "version": "v0.1.0",
+      "version": "v0.1.2",
       "required": true
     },
     {
       "repo": "https://github.com/Muxcore-Media/encryption-aesgcm",
-      "version": "v0.1.0",
+      "version": "v0.2.2",
       "required": true
     },
     {
       "repo": "https://github.com/Muxcore-Media/secrets-file",
-      "version": "v0.1.0",
+      "version": "v0.1.2",
       "required": true
     },
     {

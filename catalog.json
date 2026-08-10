@@ -1,22 +1,22 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.2.8",
+  "version": "2.3.0",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
       "name": "admin-ui",
-      "version": "v0.1.0"
+      "version": "v0.1.6"
     },
     {
       "repo": "https://github.com/Muxcore-Media/api-rest",
       "name": "api-rest",
-      "version": "v1.0.0"
+      "version": "v0.1.2"
     },
     {
       "repo": "https://github.com/Muxcore-Media/auth-local",
       "name": "auth-local",
-      "version": "v0.1.0"
+      "version": "v0.1.2"
     },
     {
       "repo": "https://github.com/Muxcore-Media/backup-local",
@@ -39,18 +39,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/call-policy-default",
       "name": "call-policy-default",
-      "version": "v0.2.0",
+      "version": "v0.1.2",
       "description": "Call policy \u2014 rate limits, time windows, groups (v0.2.0)."
-    },
-    {
-      "repo": "https://github.com/Muxcore-Media/contracts-downloader",
-      "name": "contracts-downloader",
-      "version": "v0.1.0"
-    },
-    {
-      "repo": "https://github.com/Muxcore-Media/contracts-indexer",
-      "name": "contracts-indexer",
-      "version": "v0.1.0"
     },
     {
       "repo": "https://github.com/Muxcore-Media/circuitbreaker-simple",
@@ -63,6 +53,16 @@
       "name": "config-watcher",
       "version": "v0.1.0",
       "description": "config.watcher: WatchChanges stream + ReportModuleChange fan-out."
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/contracts-downloader",
+      "name": "contracts-downloader",
+      "version": "v0.1.0"
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/contracts-indexer",
+      "name": "contracts-indexer",
+      "version": "v0.1.0"
     },
     {
       "repo": "https://github.com/Muxcore-Media/data-redaction-pattern",
@@ -79,7 +79,7 @@
     {
       "repo": "https://github.com/Muxcore-Media/database-sqlite",
       "name": "database-sqlite",
-      "version": "v0.1.0"
+      "version": "v0.1.2"
     },
     {
       "repo": "https://github.com/Muxcore-Media/distributed-lock-sqlite",
@@ -90,12 +90,12 @@
     {
       "repo": "https://github.com/Muxcore-Media/downloader-native-torrent",
       "name": "downloader-native-torrent",
-      "version": "v0.2.2"
+      "version": "v0.2.3"
     },
     {
       "repo": "https://github.com/Muxcore-Media/encryption-aesgcm",
       "name": "encryption-aesgcm",
-      "version": "v0.1.0"
+      "version": "v0.2.2"
     },
     {
       "repo": "https://github.com/Muxcore-Media/executor-shell",
@@ -116,18 +116,23 @@
     {
       "repo": "https://github.com/Muxcore-Media/indexer-piratebay",
       "name": "indexer-piratebay",
-      "version": "v0.1.2"
+      "version": "v0.1.3"
     },
     {
-      "repo": "https://github.com/Muxcore-Media/jellyfin",
-      "name": "jellyfin",
-      "version": "v0.2.0"
+      "repo": "https://github.com/Muxcore-Media/indexer-torznab",
+      "name": "indexer-torznab",
+      "version": "v0.1.0"
     },
     {
       "repo": "https://github.com/Muxcore-Media/input-validate-jsonschema",
       "name": "input-validate-jsonschema",
       "version": "v0.1.0",
       "description": "JSON Schema / regex input validation (input.validate)."
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/jellyfin",
+      "name": "jellyfin",
+      "version": "v0.2.2"
     },
     {
       "repo": "https://github.com/Muxcore-Media/logging-file",
@@ -138,37 +143,62 @@
     {
       "repo": "https://github.com/Muxcore-Media/media-automation",
       "name": "media-automation",
-      "version": "v0.1.2"
+      "version": "v0.1.4"
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/media-custom-formats",
+      "name": "media-custom-formats",
+      "version": "v0.1.3"
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/media-ffprobe",
+      "name": "media-ffprobe",
+      "version": "v0.1.4"
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-list-sync",
       "name": "media-list-sync",
-      "version": "v0.1.1"
+      "version": "v0.1.4"
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-movies",
       "name": "media-movies",
-      "version": "v0.1.0"
+      "version": "v0.1.2"
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/media-rename",
+      "name": "media-rename",
+      "version": "v0.2.3"
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-root-folders",
       "name": "media-root-folders",
-      "version": "v0.1.0"
+      "version": "v0.1.2"
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-scanner",
       "name": "media-scanner",
-      "version": "v0.1.0"
+      "version": "v0.1.2"
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/media-subtitles",
+      "name": "media-subtitles",
+      "version": "v0.4.4"
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/media-transcoder",
+      "name": "media-transcoder",
+      "version": "v0.1.2"
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-tvshows",
       "name": "media-tvshows",
-      "version": "v0.1.0"
+      "version": "v0.1.2"
     },
     {
       "repo": "https://github.com/Muxcore-Media/metadata-tmdb",
       "name": "metadata-tmdb",
-      "version": "v0.1.1"
+      "version": "v0.1.2"
     },
     {
       "repo": "https://github.com/Muxcore-Media/metrics-prometheus",
@@ -177,25 +207,30 @@
       "description": "Prometheus metrics exporter (metrics / metrics.prometheus)."
     },
     {
-      "repo": "https://github.com/Muxcore-Media/request-media",
-      "name": "request-media",
-      "version": "v0.2.0"
+      "repo": "https://github.com/Muxcore-Media/notification-apprise",
+      "name": "notification-apprise",
+      "version": "v0.1.2"
     },
     {
       "repo": "https://github.com/Muxcore-Media/notification-default",
       "name": "notification-default",
-      "version": "v0.1.0"
+      "version": "v0.1.1"
     },
     {
       "repo": "https://github.com/Muxcore-Media/publish-policy-default",
       "name": "publish-policy-default",
-      "version": "v0.2.0",
+      "version": "v0.1.2",
       "description": "Publish policy \u2014 payload/rate/capability/audit (v0.2.0)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/ratelimit-tokenbucket",
       "name": "ratelimit-tokenbucket",
       "version": "v0.1.0"
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/request-media",
+      "name": "request-media",
+      "version": "v0.2.3"
     },
     {
       "repo": "https://github.com/Muxcore-Media/scheduler-cron",
@@ -206,7 +241,7 @@
     {
       "repo": "https://github.com/Muxcore-Media/secrets-file",
       "name": "secrets-file",
-      "version": "v0.1.0"
+      "version": "v0.1.2"
     },
     {
       "repo": "https://github.com/Muxcore-Media/secrets-vault",
@@ -241,7 +276,7 @@
     {
       "repo": "https://github.com/Muxcore-Media/workflow-tapestry",
       "name": "workflow-tapestry",
-      "version": "v0.1.0"
+      "version": "v0.1.1"
     }
   ]
 }
