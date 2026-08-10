@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.4.19",
+  "version": "2.4.20",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -205,7 +205,7 @@
     {
       "repo": "https://github.com/Muxcore-Media/request-media",
       "name": "request-media",
-      "version": "v0.2.5"
+      "version": "v0.2.6"
     },
     {
       "repo": "https://github.com/Muxcore-Media/scheduler-cron",
