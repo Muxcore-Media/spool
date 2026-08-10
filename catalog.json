@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.4.22",
+  "version": "2.4.23",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -133,7 +133,7 @@
     {
       "repo": "https://github.com/Muxcore-Media/media-list-sync",
       "name": "media-list-sync",
-      "version": "v0.1.5"
+      "version": "v0.1.6"
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-movies",
