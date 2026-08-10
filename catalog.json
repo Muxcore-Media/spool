@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.3.7",
+  "version": "2.3.8",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -214,7 +214,7 @@
     {
       "repo": "https://github.com/Muxcore-Media/notification-default",
       "name": "notification-default",
-      "version": "v0.1.1"
+      "version": "v0.1.2"
     },
     {
       "repo": "https://github.com/Muxcore-Media/publish-policy-default",
