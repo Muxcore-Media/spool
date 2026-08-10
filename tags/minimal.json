@@ -1,7 +1,7 @@
 {
   "name": "minimal",
   "description": "Bare essentials: admin UI, REST API, local auth, SQLite database, encryption, secrets, and health monitoring.",
-  "version": "2.4.24",
+  "version": "2.4.46",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -10,32 +10,32 @@
     },
     {
       "repo": "https://github.com/Muxcore-Media/api-rest",
-      "version": "v0.1.4",
+      "version": "v0.1.5",
       "required": true
     },
     {
       "repo": "https://github.com/Muxcore-Media/auth-local",
-      "version": "v0.1.3",
-      "required": true
-    },
-    {
-      "repo": "https://github.com/Muxcore-Media/database-sqlite",
-      "version": "v0.1.3",
-      "required": true
-    },
-    {
-      "repo": "https://github.com/Muxcore-Media/encryption-aesgcm",
-      "version": "v0.2.4",
-      "required": true
-    },
-    {
-      "repo": "https://github.com/Muxcore-Media/secrets-file",
       "version": "v0.1.4",
       "required": true
     },
     {
+      "repo": "https://github.com/Muxcore-Media/database-sqlite",
+      "version": "v0.1.4",
+      "required": true
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/encryption-aesgcm",
+      "version": "v0.2.5",
+      "required": true
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/secrets-file",
+      "version": "v0.1.5",
+      "required": true
+    },
+    {
       "repo": "https://github.com/Muxcore-Media/health-monitor",
-      "version": "v0.1.3",
+      "version": "v0.1.4",
       "required": true
     }
   ]
