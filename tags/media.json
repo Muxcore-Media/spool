@@ -1,7 +1,7 @@
 {
   "name": "media",
   "description": "Media management pipeline: metadata providers, request intake, media libraries, automation, call/publish policy defaults, and the acquisition chain (torrent downloader, Pirate Bay indexer, scanner, root folders).",
-  "version": "2.3.0",
+  "version": "2.3.1",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/call-policy-default",
@@ -15,7 +15,7 @@
     },
     {
       "repo": "https://github.com/Muxcore-Media/metadata-tmdb",
-      "version": "v0.1.2",
+      "version": "v0.1.3",
       "required": true
     },
     {
@@ -35,17 +35,17 @@
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-automation",
-      "version": "v0.1.4",
+      "version": "v0.1.5",
       "required": false
     },
     {
       "repo": "https://github.com/Muxcore-Media/downloader-native-torrent",
-      "version": "v0.2.3",
+      "version": "v0.2.4",
       "required": false
     },
     {
       "repo": "https://github.com/Muxcore-Media/indexer-piratebay",
-      "version": "v0.1.3",
+      "version": "v0.1.4",
       "required": false
     },
     {
@@ -60,7 +60,7 @@
     },
     {
       "repo": "https://github.com/Muxcore-Media/jellyfin",
-      "version": "v0.2.2",
+      "version": "v0.2.3",
       "required": false
     }
   ]
