@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.4.70",
+  "version": "2.4.71",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -234,6 +234,12 @@
       "name": "media-transcoder",
       "version": "v0.1.5",
       "description": "FFmpeg transcoder + SettingsProvider; advertises settings."
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/media-transcoder-pool",
+      "name": "media-transcoder-pool",
+      "version": "v0.1.0",
+      "description": "Distributed transcoding pool coordinator (GPU/CPU workers) + SettingsProvider (optional peer)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-tvshows",
