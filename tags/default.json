@@ -30,7 +30,7 @@
     },
     {
       "repo": "https://github.com/Muxcore-Media/cache-redis",
-      "version": "v0.1.0",
+      "version": "v0.1.1",
       "required": true
     },
     {
