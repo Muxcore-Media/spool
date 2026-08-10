@@ -1,12 +1,13 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.4.52",
+  "version": "2.4.53",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
       "name": "admin-ui",
-      "version": "v0.1.8"
+      "version": "v0.1.9",
+      "description": "Admin UI; Settings discovery via capability + ListAll probe."
     },
     {
       "repo": "https://github.com/Muxcore-Media/api-rest",
