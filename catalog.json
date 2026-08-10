@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.3.2",
+  "version": "2.3.3",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -11,7 +11,7 @@
     {
       "repo": "https://github.com/Muxcore-Media/api-rest",
       "name": "api-rest",
-      "version": "v0.1.2"
+      "version": "v0.1.3"
     },
     {
       "repo": "https://github.com/Muxcore-Media/auth-local",
