@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.4.43",
+  "version": "2.4.44",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -21,8 +21,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/backup-local",
       "name": "backup-local",
-      "version": "v0.1.0",
-      "description": "Local BackupService (.tar.gz) with optional Backupable peer ExportState/ImportState."
+      "version": "v0.1.1",
+      "description": "Local filesystem backup/restore + SettingsProvider."
     },
     {
       "repo": "https://github.com/Muxcore-Media/cache-local",
