@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.4.38",
+  "version": "2.4.39",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -233,7 +233,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/spool-resolver-http",
       "name": "spool-resolver-http",
-      "version": "v0.1.2"
+      "version": "v0.1.3",
+      "description": "HTTPS spool tag resolver with SSRF allowlist + SettingsProvider."
     },
     {
       "repo": "https://github.com/Muxcore-Media/tracing-otlp",
