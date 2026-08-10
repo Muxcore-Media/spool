@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.4.13",
+  "version": "2.4.14",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -96,7 +96,7 @@
     {
       "repo": "https://github.com/Muxcore-Media/health-monitor",
       "name": "health-monitor",
-      "version": "v0.1.3"
+      "version": "v0.1.4"
     },
     {
       "repo": "https://github.com/Muxcore-Media/input-validate-jsonschema",
