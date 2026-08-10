@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.4.73",
+  "version": "2.4.74",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -232,8 +232,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/media-tagging",
       "name": "media-tagging",
-      "version": "v0.1.0",
-      "description": "Content tagging + rule-based classification scaffold + SettingsProvider (optional peer)."
+      "version": "v0.1.1",
+      "description": "Content tagging + rule-based classification (:9740/:9741) + SettingsProvider (optional peer)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-transcoder",
