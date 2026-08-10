@@ -200,8 +200,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/scheduler-cron",
       "name": "scheduler-cron",
-      "version": "v0.1.1",
-      "description": "Cron scheduler \u2014 events/timeouts/one-shot/TZ (v0.1.1); durable store still open."
+      "version": "v0.1.2",
+      "description": "Cron scheduler \u2014 persist+catch-up (v0.1.2)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/secrets-file",
