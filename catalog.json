@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.4.62",
+  "version": "2.4.63",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -168,6 +168,12 @@
       "name": "media-movies",
       "version": "v0.1.9",
       "description": "Movie library + SettingsProvider; advertises settings."
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/media-music",
+      "name": "media-music",
+      "version": "v0.1.0",
+      "description": "Lidarr-class music library manager scaffold + SettingsProvider (optional peer)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-rename",
