@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.1.2",
+  "version": "2.1.3",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -71,7 +71,7 @@
     {
       "repo": "https://github.com/Muxcore-Media/downloader-native-torrent",
       "name": "downloader-native-torrent",
-      "version": "v0.2.0"
+      "version": "v0.2.2"
     },
     {
       "repo": "https://github.com/Muxcore-Media/encryption-aesgcm",
@@ -96,7 +96,7 @@
     {
       "repo": "https://github.com/Muxcore-Media/indexer-piratebay",
       "name": "indexer-piratebay",
-      "version": "v0.1.0"
+      "version": "v0.1.2"
     },
     {
       "repo": "https://github.com/Muxcore-Media/jellyfin",
@@ -116,7 +116,12 @@
     {
       "repo": "https://github.com/Muxcore-Media/media-automation",
       "name": "media-automation",
-      "version": "v0.1.0"
+      "version": "v0.1.2"
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/media-list-sync",
+      "name": "media-list-sync",
+      "version": "v0.1.1"
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-movies",
@@ -179,6 +184,12 @@
       "version": "v0.1.0"
     },
     {
+      "repo": "https://github.com/Muxcore-Media/secrets-vault",
+      "name": "secrets-vault",
+      "version": "v0.1.0",
+      "description": "External secrets backends (Vault/OpenBao, Infisical, AWS/GCP/Azure). Alternative to secrets-file — only one secrets module per mesh."
+    },
+    {
       "repo": "https://github.com/Muxcore-Media/serialization-safe",
       "name": "serialization-safe",
       "version": "v0.1.0"
@@ -196,7 +207,9 @@
     {
       "repo": "https://github.com/Muxcore-Media/worker-pool-memory",
       "name": "worker-pool-memory",
-      "version": "v0.1.0"
+      "version": "v0.1.0",
+      "deprecated": true,
+      "description": "Deprecated: prefer core built-in worker pool. Kept for compatibility only."
     },
     {
       "repo": "https://github.com/Muxcore-Media/workflow-tapestry",
