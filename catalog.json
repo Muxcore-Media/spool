@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.4.51",
+  "version": "2.4.52",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -17,6 +17,12 @@
       "repo": "https://github.com/Muxcore-Media/auth-local",
       "name": "auth-local",
       "version": "v0.1.4"
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/auth-oidc",
+      "name": "auth-oidc",
+      "version": "v0.1.2",
+      "description": "OIDC AuthProvider/Authorizer/Identity + SettingsProvider."
     },
     {
       "repo": "https://github.com/Muxcore-Media/backup-local",
