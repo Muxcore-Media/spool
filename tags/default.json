@@ -1,11 +1,11 @@
 {
   "name": "default",
   "description": "The official MuxCore starter setup. Includes admin UI, REST API, local auth, SQLite database, Redis cache, call/publish policy defaults, health monitoring, rate limiting, cron scheduler, encryption, secrets management, and the tapestry workflow engine.",
-  "version": "2.4.58",
+  "version": "2.4.59",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
-      "version": "v0.1.9",
+      "version": "v0.1.10",
       "required": true
     },
     {
