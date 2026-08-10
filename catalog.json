@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.1.4",
+  "version": "2.1.5",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -72,7 +72,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/distributed-lock-sqlite",
       "name": "distributed-lock-sqlite",
-      "version": "v0.1.0"
+      "version": "v0.1.0",
+      "description": "SQLite DistributedLockProvider \u2014 single-node preferred; shared-volume/multi-writer unsupported (see module COMPATIBILITY)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/downloader-native-torrent",
@@ -193,7 +194,7 @@
       "repo": "https://github.com/Muxcore-Media/secrets-vault",
       "name": "secrets-vault",
       "version": "v0.1.0",
-      "description": "External secrets backends (Vault/OpenBao, Infisical, AWS/GCP/Azure). Alternative to secrets-file — only one secrets module per mesh."
+      "description": "External secrets backends (Vault/OpenBao, Infisical, AWS/GCP/Azure). Alternative to secrets-file \u2014 only one secrets module per mesh."
     },
     {
       "repo": "https://github.com/Muxcore-Media/serialization-safe",
