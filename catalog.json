@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.4.31",
+  "version": "2.4.32",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -80,7 +80,7 @@
     {
       "repo": "https://github.com/Muxcore-Media/encryption-aesgcm",
       "name": "encryption-aesgcm",
-      "version": "v0.2.4"
+      "version": "v0.2.5"
     },
     {
       "repo": "https://github.com/Muxcore-Media/executor-shell",
