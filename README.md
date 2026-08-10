@@ -33,12 +33,13 @@ muxcored --tag library-plus
 
 | Tag | Description |
 |-----|-------------|
-| `default` | Admin UI, REST API, local auth, SQLite, Redis cache, call/publish policy defaults, encryption, secrets, health monitoring, rate limiting, cron scheduler, tapestry workflow |
+| `default` | Admin UI, REST API, local auth, SQLite, **cache-local**, call/publish policy defaults, encryption, secrets, health monitoring, rate limiting, cron scheduler, tapestry workflow |
 | `minimal` | Bare essentials: admin UI, REST API, local auth, SQLite, encryption, secrets, health monitoring |
 | `media` | TMDB metadata, movie/TV libraries, automation, call/publish policies, scanner, roots, Jellyfin |
 | `acquisition` | Fixture-first ingest: scanner, root folders, optional list sync — **no** Pirate Bay / Torznab pin |
 | `library-plus` | Optional: `media-music` + `media-books` (required), `media-comics` + `media-audiobooks` (optional) — not part of `default`/`media` |
 | `workflow` | Optional: `workflow-tapestry` DAG engine — also listed optional on `default`; opt in with `--tag workflow` |
+| `cache-redis` | Optional: swap to [`cache-redis`](https://github.com/Muxcore-Media/cache-redis) (shared Redis) — **not** default; do not combine with `cache-local` |
 | `secrets-vault` | Optional: swap to [`secrets-vault`](https://github.com/Muxcore-Media/secrets-vault) (Vault/OpenBao / cloud mocks for CI) — **not** default; do not combine with `secrets-file` |
 
 Every module entry in a tag pins an explicit published semver (`vX.Y.Z`) that must match `catalog.json`. Floating `latest` is rejected by validation.
@@ -86,6 +87,16 @@ muxcored --tag workflow
 
 Loads [`workflow-tapestry`](https://github.com/Muxcore-Media/workflow-tapestry) (`v0.1.6`). Also present as `required: false` on the `default` tag.
 
+### Optional `cache-redis`
+
+Default keeps [`cache-local`](https://github.com/Muxcore-Media/cache-local). For multi-host / durable shared cache:
+
+```bash
+muxcored --tag cache-redis
+```
+
+Do **not** combine with `cache-local` in the same mesh. CI in the `cache-redis` repo uses miniredis for unit tests and optional `redis:7-alpine` for a live round-trip.
+
 ### Optional `secrets-vault`
 
 Default / `minimal` keep [`secrets-file`](https://github.com/Muxcore-Media/secrets-file). Swap to Vault/OpenBao (or other backends) with:
@@ -112,7 +123,11 @@ Preset tags (`default`, `minimal`) pin [`secrets-file`](https://github.com/Muxco
 
 ### Cache backends
 
-Preset tags that need a shared cache pin [`cache-redis`](https://github.com/Muxcore-Media/cache-redis). Catalog also lists [`cache-local`](https://github.com/Muxcore-Media/cache-local) (`v0.1.0`) for a **process-local** in-memory `CacheLayer` (`cache.local`, plus legacy `cache.memory` alias). Use `cache-local` only on single-node / ephemeral caches — not as a multi-host substitute for Redis.
+Preset tags `default` (and laptop demos) pin [`cache-local`](https://github.com/Muxcore-Media/cache-local) (`v0.1.1`) for a **process-local** in-memory `CacheLayer` (`cache.local`, plus legacy `cache.memory` alias). Optional tag [`cache-redis`](tags/cache-redis.json) pins [`cache-redis`](https://github.com/Muxcore-Media/cache-redis) (`v0.1.5`) when you need a shared Redis. **Not** part of default/minimal — opt in with `--tag cache-redis`. Never run both cache modules (one `cache` capability per mesh).
+
+```bash
+muxcored --tag cache-redis
+```
 
 ### Tag Definition Format
 
