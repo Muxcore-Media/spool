@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.4.33",
+  "version": "2.4.34",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -194,7 +194,7 @@
     {
       "repo": "https://github.com/Muxcore-Media/publish-policy-default",
       "name": "publish-policy-default",
-      "version": "v0.2.0",
+      "version": "v0.2.1",
       "description": "Publish policy \u2014 payload/rate/capability/audit (v0.2.0)."
     },
     {
