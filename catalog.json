@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.4.50",
+  "version": "2.4.51",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -211,8 +211,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/scheduler-cron",
       "name": "scheduler-cron",
-      "version": "v0.1.4",
-      "description": "Cron scheduler \u2014 muxcored integration + persist/catch-up (v0.1.3)."
+      "version": "v0.1.5",
+      "description": "Cron scheduler + SettingsProvider (timezone/store_path/catch_up)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/secrets-file",
