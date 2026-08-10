@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.4.64",
+  "version": "2.4.65",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -150,6 +150,12 @@
       "name": "media-books",
       "version": "v0.1.0",
       "description": "Readarr-class book library manager scaffold + SettingsProvider (optional peer)."
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/media-comics",
+      "name": "media-comics",
+      "version": "v0.1.0",
+      "description": "Manga/comic series+issue library manager scaffold + SettingsProvider (optional peer)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-custom-formats",
