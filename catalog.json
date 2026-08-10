@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.4.42",
+  "version": "2.4.43",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -74,8 +74,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/distributed-lock-sqlite",
       "name": "distributed-lock-sqlite",
-      "version": "v0.1.0",
-      "description": "SQLite DistributedLockProvider \u2014 single-node preferred; shared-volume/multi-writer unsupported (see module COMPATIBILITY)."
+      "version": "v0.1.1",
+      "description": "SQLite distributed lock + SettingsProvider (db_path/sweep)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/encryption-aesgcm",
