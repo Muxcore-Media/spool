@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -59,7 +59,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/config-watcher",
       "name": "config-watcher",
-      "version": "v0.1.0"
+      "version": "v0.1.0",
+      "description": "config.watcher: WatchChanges stream + ReportModuleChange fan-out."
     },
     {
       "repo": "https://github.com/Muxcore-Media/data-redaction-pattern",
