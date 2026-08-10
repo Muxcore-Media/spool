@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.1.7",
+  "version": "2.1.8",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -95,7 +95,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/feature-flags-file",
       "name": "feature-flags-file",
-      "version": "v0.1.0"
+      "version": "v0.1.0",
+      "description": "YAML feature.flags provider with SIGHUP reload."
     },
     {
       "repo": "https://github.com/Muxcore-Media/health-monitor",
