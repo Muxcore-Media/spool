@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.4.41",
+  "version": "2.4.42",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -102,8 +102,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/input-validate-jsonschema",
       "name": "input-validate-jsonschema",
-      "version": "v0.1.0",
-      "description": "JSON Schema / regex input validation (input.validate)."
+      "version": "v0.1.1",
+      "description": "JSON Schema / regex input validation + SettingsProvider (data_dir)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/jellyfin",
