@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.4.32",
+  "version": "2.4.33",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -39,7 +39,7 @@
     {
       "repo": "https://github.com/Muxcore-Media/call-policy-default",
       "name": "call-policy-default",
-      "version": "v0.3.1",
+      "version": "v0.3.2",
       "description": "Call policy \u2014 dynamic grants + rate/time/groups (v0.3.0)."
     },
     {
