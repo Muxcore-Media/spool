@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.4.67",
+  "version": "2.4.68",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -305,6 +305,12 @@
       "name": "storage-ceph",
       "version": "v0.1.0",
       "description": "Ceph/Rook RGW StorageProvider + SettingsProvider (optional peer)."
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/storage-overlay",
+      "name": "storage-overlay",
+      "version": "v0.1.0",
+      "description": "Storage overlay: encryption, compression, content-hash dedup + SettingsProvider (optional peer)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/storage-s3",
