@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.2.6",
+  "version": "2.2.7",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -219,7 +219,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/tracing-otlp",
       "name": "tracing-otlp",
-      "version": "v0.1.0"
+      "version": "v0.1.1",
+      "description": "OTLP tracing (tracing/tracing.otlp); roles infrastructure+observability."
     },
     {
       "repo": "https://github.com/Muxcore-Media/worker-pool-memory",
