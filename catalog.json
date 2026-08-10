@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.4.40",
+  "version": "2.4.41",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -113,8 +113,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/logging-file",
       "name": "logging-file",
-      "version": "v0.1.0",
-      "description": "JSONL file logger; LOG_MAX_SIZE_MB / LOG_MAX_BACKUPS rotation."
+      "version": "v0.1.1",
+      "description": "File JSONL logger with rotation + SettingsProvider."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-automation",
