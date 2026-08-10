@@ -162,9 +162,9 @@ def check_remote_tags(mods: list[dict]) -> None:
 def main() -> None:
     cat = load(ROOT / "catalog.json")
     mods = check_catalog(cat)
-    catalog_repos = {m["repo"] for m in mods}
+    catalog_by_repo = {m["repo"]: m["version"] for m in mods}
     for path in sorted((ROOT / "tags").glob("*.json")):
-        check_tag(path, catalog_repos)
+        check_tag(path, catalog_by_repo, cat["version"])
         print(f"OK {path.name}")
     print(f"OK catalog.json ({len(mods)} modules)")
     check_remote_tags(mods)
