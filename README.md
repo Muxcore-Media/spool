@@ -19,10 +19,10 @@ muxcored --tag default
 # Use a minimal preset
 muxcored --tag minimal
 
-# Media libraries + optional acquisition chain
+# Media libraries + scanner / roots
 muxcored --tag media
 
-# Strict acquisition chain only
+# Library ingest helpers
 muxcored --tag acquisition
 ```
 
@@ -32,8 +32,8 @@ muxcored --tag acquisition
 |-----|-------------|
 | `default` | Admin UI, REST API, local auth, SQLite, Redis cache, call/publish policy defaults, encryption, secrets, health monitoring, rate limiting, cron scheduler, tapestry workflow |
 | `minimal` | Bare essentials: admin UI, REST API, local auth, SQLite, encryption, secrets, health monitoring |
-| `media` | TMDB metadata, movie/TV libraries, automation, call/publish policies, optional acquisition chain and Jellyfin |
-| `acquisition` | Native torrent downloader, Pirate Bay indexer, media scanner, root folders (all required) |
+| `media` | TMDB metadata, movie/TV libraries, automation, call/publish policies, scanner, roots, Jellyfin |
+| `acquisition` | Media scanner, root folders, optional list sync |
 
 `worker-pool-memory` remains in `catalog.json` but is **deprecated** (prefer core’s built-in worker pool).
 
@@ -86,8 +86,8 @@ Each module repo must have a `muxcore.json` at its root with:
   "version": "1.0.0",
   "icon": "https://...",
   "author": "Author Name",
-  "kind": "downloader",
-  "capabilities": ["downloader.torrent"],
+  "kind": "example",
+  "capabilities": ["example.capability"],
   "dependencies": [],
   "homepage": "https://github.com/org/repo"
 }
@@ -99,14 +99,14 @@ If your module uses contract repos that are not from the `Muxcore-Media` GitHub 
 
 ```json
 {
-  "name": "My Custom Downloader",
-  "kind": "downloader",
-  "capabilities": ["downloader.custom"],
+  "name": "My Custom Module",
+  "kind": "example",
+  "capabilities": ["example.custom"],
   "contracts": [
     {
-      "repo": "github.com/my-org/contracts-downloader",
+      "repo": "github.com/my-org/contracts-example",
       "version": "v2.0.0",
-      "interface": "Downloader"
+      "interface": "Example"
     }
   ]
 }
@@ -114,7 +114,7 @@ If your module uses contract repos that are not from the `Muxcore-Media` GitHub 
 
 #### How Contract Reconciliation Works
 
-MuxCore uses Go's nominal type system for compile-time safety. Two interfaces with identical method sets but different package paths (e.g., `github.com/my-org/contracts-downloader.Downloader` vs `github.com/Muxcore-Media/contracts-downloader.Downloader`) are different types in Go.
+MuxCore uses Go's nominal type system for compile-time safety. Two interfaces with identical method sets but different package paths (e.g., `github.com/my-org/contracts-example.Downloader` vs `github.com/Muxcore-Media/contracts-example.Example`) are different types in Go.
 
 When MuxCore tooling reconciles a module with non-canonical contracts:
 
@@ -132,12 +132,12 @@ Third-party contract repos must define interfaces with **structurally identical 
 **Recommended:** Use Go type aliases to avoid reconciliation entirely:
 
 ```go
-package downloader
+package example
 
-import "github.com/Muxcore-Media/contracts-downloader"
+import "github.com/Muxcore-Media/contracts-example"
 
 // This IS the same type — no reconciliation needed
-type Downloader = contracts_downloader.Downloader
+type Example = contracts_example.Example
 ```
 
 Modules that use type aliases don't need contract declarations — the Go compiler already sees them as the canonical types.
