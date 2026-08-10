@@ -70,6 +70,12 @@
       "description": "PII redaction via field/path/regex rules (data.redaction)."
     },
     {
+      "repo": "https://github.com/Muxcore-Media/database-postgres",
+      "name": "database-postgres",
+      "version": "v0.1.0",
+      "description": "PostgreSQL DatabaseProvider (pgx) — database / database.postgres."
+    },
+    {
       "repo": "https://github.com/Muxcore-Media/database-sqlite",
       "name": "database-sqlite",
       "version": "v0.1.0"
