@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.4.61",
+  "version": "2.4.62",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -86,6 +86,12 @@
       "name": "distributed-lock-sqlite",
       "version": "v0.1.2",
       "description": "SQLite distributed lock + SettingsProvider; advertises settings."
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/downloader-debrid",
+      "name": "downloader-debrid",
+      "version": "v0.1.0",
+      "description": "Real-Debrid/AllDebrid unrestrict bridge + SettingsProvider (optional peer)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/downloader-sabnzbd",
