@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.4.49",
+  "version": "2.4.50",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -179,8 +179,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/metrics-prometheus",
       "name": "metrics-prometheus",
-      "version": "v0.1.0",
-      "description": "Prometheus metrics exporter (metrics / metrics.prometheus)."
+      "version": "v0.1.1",
+      "description": "Prometheus metrics exporter + SettingsProvider (metrics_path)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/notification-apprise",
