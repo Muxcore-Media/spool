@@ -12,7 +12,7 @@
     {
       "repo": "https://github.com/Muxcore-Media/api-rest",
       "name": "api-rest",
-      "version": "v0.1.6",
+      "version": "v0.1.7",
       "description": "REST API gateway + SettingsProvider; advertises settings."
     },
     {
