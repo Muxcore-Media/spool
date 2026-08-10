@@ -1,7 +1,7 @@
 {
   "name": "media",
-  "description": "Media management pipeline: metadata providers, request intake, media libraries, automation, call/publish policy defaults, scanner, root folders, and Jellyfin bridge.",
-  "version": "2.4.75",
+  "description": "Media management pipeline: metadata providers, request intake, media libraries, automation, call/publish policy defaults, scanner, root folders, and Jellyfin bridge. Fixture-friendly — no live indexer defaults.",
+  "version": "2.4.76",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/call-policy-default",
