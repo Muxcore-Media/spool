@@ -1,0 +1,52 @@
+{
+  "name": "playback-plus-postgres",
+  "description": "Playback parity stack with PostgreSQL/Timescale storage: playback-plus modules plus database-postgres and optional cache-redis. Set PLAYBACK_MONITOR_DATABASE_URL (or DATABASE_URL) and optionally PLAYBACK_MONITOR_TIMESCALE=1 for session hypertable.",
+  "version": "0.1.0",
+  "modules": [
+    {
+      "repo": "https://github.com/Muxcore-Media/playback-contract",
+      "version": "v0.1.0",
+      "required": true
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/playback-monitor",
+      "version": "v0.1.0",
+      "required": true
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/playback-guard",
+      "version": "v0.1.0",
+      "required": false
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/jellyfin",
+      "version": "v0.3.0",
+      "required": false
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/plex",
+      "version": "v0.1.0",
+      "required": false
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/emby",
+      "version": "v0.1.0",
+      "required": false
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/notification-apprise",
+      "version": "v0.1.0",
+      "required": false
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/database-postgres",
+      "version": "v0.1.0",
+      "required": true
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/cache-redis",
+      "version": "v0.1.5",
+      "required": false
+    }
+  ]
+}

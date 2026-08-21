@@ -1,7 +1,7 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.4.77",
+  "version": "2.4.78",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
@@ -18,8 +18,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/auth-local",
       "name": "auth-local",
-      "version": "v0.1.5",
-      "description": "Local auth + SettingsProvider; advertises settings."
+      "version": "v0.1.7",
+      "description": "Local auth + invite links + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/auth-oidc",
@@ -98,6 +98,12 @@
       "name": "downloader-sabnzbd",
       "version": "v0.1.0",
       "description": "SABnzbd HTTP API bridge for NZB/usenet downloads + SettingsProvider."
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/downloader-qbittorrent",
+      "name": "downloader-qbittorrent",
+      "version": "v0.1.0",
+      "description": "qBittorrent WebUI peer downloader (fixture-gated CI; live WebUI opt-in)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/encryption-aesgcm",
@@ -291,8 +297,14 @@
     {
       "repo": "https://github.com/Muxcore-Media/request-media",
       "name": "request-media",
-      "version": "v0.2.7",
-      "description": "Media requests + SettingsProvider; advertises settings."
+      "version": "v0.3.0",
+      "description": "Media requests + approval ACL + SettingsProvider; advertises settings."
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/userdata-local",
+      "name": "userdata-local",
+      "version": "v0.1.0",
+      "description": "Durable per-user progress/favorites/prefs/queue (household userdata)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/scheduler-cron",
