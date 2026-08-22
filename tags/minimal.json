@@ -6,37 +6,44 @@
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
       "version": "v0.1.10",
-      "required": true
+      "required": true,
+      "checksum": "sha256:6c53948f5a03fb8be2e4bce1cf4726bf06708b29d2af7c7e350e9394199cbb17"
     },
     {
       "repo": "https://github.com/Muxcore-Media/api-rest",
       "version": "v0.1.7",
-      "required": true
+      "required": true,
+      "checksum": "sha256:9dbb05c9d13f90afaef1de51b9a430e83cbf06601b52df3fbb30001ec1bdb770"
     },
     {
       "repo": "https://github.com/Muxcore-Media/auth-local",
       "version": "v0.1.5",
-      "required": true
+      "required": true,
+      "checksum": "sha256:fc70f8d8bfc83e9a24315a5b3505a0a66f0dbc976626d677d35e301d7d394b81"
     },
     {
       "repo": "https://github.com/Muxcore-Media/database-sqlite",
       "version": "v0.1.5",
-      "required": true
+      "required": true,
+      "checksum": "sha256:67266beee44539dbb41f161d39665c4ba4741b03c10a4b7ce3a9d3162e65b5b0"
     },
     {
       "repo": "https://github.com/Muxcore-Media/encryption-aesgcm",
       "version": "v0.2.6",
-      "required": true
+      "required": true,
+      "checksum": "sha256:3a754b2e8efafb47fd686c0171a57f0586bf260812e707f3c199bb9e91fdf5ef"
     },
     {
       "repo": "https://github.com/Muxcore-Media/secrets-file",
       "version": "v0.1.6",
-      "required": true
+      "required": true,
+      "checksum": "sha256:129fe1decc0050f2e77006a40677f233f3197944d2f52ec63ba3d4d99eeb3b10"
     },
     {
       "repo": "https://github.com/Muxcore-Media/health-monitor",
       "version": "v0.1.5",
-      "required": true
+      "required": true,
+      "checksum": "sha256:7cc8bf9daa706d9252a9031fc59818a772c8b3e79ef0a8c162fa4db5b11d1646"
     }
   ]
 }
