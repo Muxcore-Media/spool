@@ -6,57 +6,68 @@
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
       "version": "v0.1.10",
-      "required": true
+      "required": true,
+      "checksum": "sha256:8aebabe4a84b42d76cc5773997e54c5664aa04fd444b197c2ac40687257b12f8"
     },
     {
       "repo": "https://github.com/Muxcore-Media/api-rest",
       "version": "v0.1.7",
-      "required": true
+      "required": true,
+      "checksum": "sha256:647eaaac0878d776f3eb156a261ba17cbd3975e3ef388acadfb6b6c797e279c4"
     },
     {
       "repo": "https://github.com/Muxcore-Media/auth-local",
       "version": "v0.1.5",
-      "required": true
+      "required": true,
+      "checksum": "sha256:81c9c92eed4088474f05c972952b2a74ec0bb33ec1c267f1cfe6db2cbd270cb1"
     },
     {
       "repo": "https://github.com/Muxcore-Media/call-policy-default",
       "version": "v0.3.3",
-      "required": true
+      "required": true,
+      "checksum": "sha256:de18042294001619504b17523a1d85fc2193db99e804aa0b3d7e38cb7147fe3f"
     },
     {
       "repo": "https://github.com/Muxcore-Media/publish-policy-default",
       "version": "v0.2.2",
-      "required": true
+      "required": true,
+      "checksum": "sha256:5ef884d3e72b5591a7e5173ad38e9d5916031d355db796190d8f2d5ebaa499f4"
     },
     {
       "repo": "https://github.com/Muxcore-Media/cache-local",
       "version": "v0.1.1",
-      "required": true
+      "required": true,
+      "checksum": "sha256:c0a09387928263f2180d33fdbb9e91c321df8673dc59fe965c3595494671a640"
     },
     {
       "repo": "https://github.com/Muxcore-Media/database-sqlite",
       "version": "v0.1.5",
-      "required": true
+      "required": true,
+      "checksum": "sha256:bd93abee988888116779e0fae95fe1bb597aa93c4ca381cd9314f5e795027791"
     },
     {
       "repo": "https://github.com/Muxcore-Media/encryption-aesgcm",
       "version": "v0.2.6",
-      "required": true
+      "required": true,
+      "checksum": "sha256:ff671bb64aa8e4999b3b1fc3a783c460ce34a30ad6a71e71338b75f2b6ba2a14"
     },
     {
       "repo": "https://github.com/Muxcore-Media/secrets-file",
       "version": "v0.1.6",
-      "required": true
+      "required": true,
+      "checksum": "sha256:fdc474541e45572a8588c049119d038a76311b5edc12d0de832fd874b98fb058"
     },
     {
       "repo": "https://github.com/Muxcore-Media/health-monitor",
       "version": "v0.1.5",
-      "required": true
+      "required": true,
+      "checksum": "sha256:7940d0d8cc4b3408979aef0973b673eb2b4c36b1c0f809023d2ae2971fc8b3fa"
     },
     {
       "repo": "https://github.com/Muxcore-Media/ratelimit-tokenbucket",
       "version": "v0.1.2",
-      "required": true
+      "required": true,
+      "checksum": "sha256:5bd63eb7b7fb2eb8fad7728b7902c1b327831897be08123eaaa755c97b769b6b"
     },
     {
       "repo": "https://github.com/Muxcore-Media/tracing-otlp",
