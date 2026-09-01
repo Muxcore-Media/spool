@@ -106,6 +106,12 @@
       "description": "qBittorrent WebUI peer downloader (fixture-gated CI; live WebUI opt-in)."
     },
     {
+      "repo": "https://github.com/Muxcore-Media/emby",
+      "name": "emby",
+      "version": "v0.1.0",
+      "description": "Emby bridge — session poll, plugin SSE ingest, and playback mesh events (Tracearr parity)."
+    },
+    {
       "repo": "https://github.com/Muxcore-Media/encryption-aesgcm",
       "name": "encryption-aesgcm",
       "version": "v0.2.6",
@@ -174,6 +180,12 @@
       "name": "media-custom-formats",
       "version": "v0.1.6",
       "description": "Custom formats scoring + SettingsProvider; advertises settings."
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/media-dlna",
+      "name": "media-dlna",
+      "version": "v0.1.0",
+      "description": "DLNA/UPnP media server exposing MuxCore library paths to TVs and renderers."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-ffprobe",
@@ -260,6 +272,12 @@
       "description": "TV library + SettingsProvider; advertises settings."
     },
     {
+      "repo": "https://github.com/Muxcore-Media/metadata-musicbrainz",
+      "name": "metadata-musicbrainz",
+      "version": "v0.1.0",
+      "description": "MusicBrainz metadata provider for music artists and release groups."
+    },
+    {
       "repo": "https://github.com/Muxcore-Media/metadata-tmdb",
       "name": "metadata-tmdb",
       "version": "v0.1.5"
@@ -281,6 +299,24 @@
       "name": "notification-default",
       "version": "v0.1.6",
       "description": "Notification channels + SettingsProvider; advertises settings."
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/playback-guard",
+      "name": "playback-guard",
+      "version": "v0.1.0",
+      "description": "Sharing detection, trust scores, and session guard rules (Tracearr parity)."
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/playback-monitor",
+      "name": "playback-monitor",
+      "version": "v0.1.0",
+      "description": "Session history, live activity, and playback analytics (Tautulli / Tracearr core)."
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/plex",
+      "name": "plex",
+      "version": "v0.1.0",
+      "description": "Plex bridge — session poll and playback mesh events for playback-monitor (Tautulli / Tracearr parity)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/publish-policy-default",

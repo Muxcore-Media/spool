@@ -1,73 +1,79 @@
 {
   "name": "default",
-  "description": "The official MuxCore starter setup. Includes admin UI, REST API, local auth, SQLite database, local in-memory cache, call/publish policy defaults, health monitoring, rate limiting, cron scheduler, encryption, secrets management, and the tapestry workflow engine.",
-  "version": "2.4.77",
+  "description": "The official MuxCore starter setup. Includes admin UI, REST API, local auth, SQLite database, local in-memory cache, call/publish policy defaults, health monitoring, rate limiting, cron scheduler, encryption, secrets management, durable userdata, and the tapestry workflow engine.",
+  "version": "2.4.78",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
       "version": "v0.1.10",
       "required": true,
-      "checksum": "sha256:8aebabe4a84b42d76cc5773997e54c5664aa04fd444b197c2ac40687257b12f8"
+      "checksum": "sha256:35dc6c6638e367748d7ea8b2cb7b305fcad9cedb00fafaf8dbe1d4dade2959dd"
     },
     {
       "repo": "https://github.com/Muxcore-Media/api-rest",
       "version": "v0.1.7",
       "required": true,
-      "checksum": "sha256:647eaaac0878d776f3eb156a261ba17cbd3975e3ef388acadfb6b6c797e279c4"
+      "checksum": "sha256:c8027628b36839cf4acf458e1d26f9d1e2e61596068532e7a1fe634b4a204b0e"
     },
     {
       "repo": "https://github.com/Muxcore-Media/auth-local",
-      "version": "v0.1.5",
+      "version": "v0.1.7",
       "required": true,
-      "checksum": "sha256:81c9c92eed4088474f05c972952b2a74ec0bb33ec1c267f1cfe6db2cbd270cb1"
+      "checksum": "sha256:bc0d04e2e8e2f1c787eeec1bd940a1b5db31f67b7dae79960f3b266353ea0fa8"
     },
     {
       "repo": "https://github.com/Muxcore-Media/call-policy-default",
       "version": "v0.3.3",
       "required": true,
-      "checksum": "sha256:de18042294001619504b17523a1d85fc2193db99e804aa0b3d7e38cb7147fe3f"
+      "checksum": "sha256:0c60bb6cd43c2e5ad42a963df609ce25b4f92946506a0ec7302607774bdd0346"
     },
     {
       "repo": "https://github.com/Muxcore-Media/publish-policy-default",
       "version": "v0.2.2",
       "required": true,
-      "checksum": "sha256:5ef884d3e72b5591a7e5173ad38e9d5916031d355db796190d8f2d5ebaa499f4"
+      "checksum": "sha256:0c813c525001a2152af801360750349eaa176fe67165b0c52a5f14c4e0df50df"
     },
     {
       "repo": "https://github.com/Muxcore-Media/cache-local",
       "version": "v0.1.1",
       "required": true,
-      "checksum": "sha256:c0a09387928263f2180d33fdbb9e91c321df8673dc59fe965c3595494671a640"
+      "checksum": "sha256:7ef377b26535b7afd6d3f10c638bd095682cb99dde7b76b4ee2f086920b11c15"
     },
     {
       "repo": "https://github.com/Muxcore-Media/database-sqlite",
       "version": "v0.1.5",
       "required": true,
-      "checksum": "sha256:bd93abee988888116779e0fae95fe1bb597aa93c4ca381cd9314f5e795027791"
+      "checksum": "sha256:07047d50c290691555ddf38a23e911ba68afb437f493a3ccea09527297a8dd20"
     },
     {
       "repo": "https://github.com/Muxcore-Media/encryption-aesgcm",
       "version": "v0.2.6",
       "required": true,
-      "checksum": "sha256:ff671bb64aa8e4999b3b1fc3a783c460ce34a30ad6a71e71338b75f2b6ba2a14"
+      "checksum": "sha256:f2313c4c640c98cc85f4af52226135d488331a0be1c8c42e47308357e491d83f"
     },
     {
       "repo": "https://github.com/Muxcore-Media/secrets-file",
       "version": "v0.1.6",
       "required": true,
-      "checksum": "sha256:fdc474541e45572a8588c049119d038a76311b5edc12d0de832fd874b98fb058"
+      "checksum": "sha256:ae3a7435ad4ec2847db7cd2a89c6cbeb65176af19925e68ac028cc4cca2006ed"
     },
     {
       "repo": "https://github.com/Muxcore-Media/health-monitor",
       "version": "v0.1.5",
       "required": true,
-      "checksum": "sha256:7940d0d8cc4b3408979aef0973b673eb2b4c36b1c0f809023d2ae2971fc8b3fa"
+      "checksum": "sha256:f0143e49569cf2defb7961ce6af7f140846b077c5f4fe7646b05881ded0c1811"
     },
     {
       "repo": "https://github.com/Muxcore-Media/ratelimit-tokenbucket",
       "version": "v0.1.2",
       "required": true,
-      "checksum": "sha256:5bd63eb7b7fb2eb8fad7728b7902c1b327831897be08123eaaa755c97b769b6b"
+      "checksum": "sha256:7d95b8d44dbc44d71a46d9133a58aaec0bf8d3680d0d52799dc253c5ce1e15e9"
+    },
+    {
+      "repo": "https://github.com/Muxcore-Media/userdata-local",
+      "version": "v0.1.0",
+      "required": true,
+      "checksum": "sha256:166214fa3dcfa2941cdd888163a2a7bb63a4cd52dfcb8562aefa99bccbeeda33"
     },
     {
       "repo": "https://github.com/Muxcore-Media/tracing-otlp",
@@ -82,7 +88,8 @@
     {
       "repo": "https://github.com/Muxcore-Media/workflow-tapestry",
       "version": "v0.1.6",
-      "required": false
+      "required": false,
+      "checksum": "sha256:4ab308ec64e86bf77de138101b2b661fa756283e040f2a9b2f488ece34be61f1"
     },
     {
       "repo": "https://github.com/Muxcore-Media/feature-flags-file",

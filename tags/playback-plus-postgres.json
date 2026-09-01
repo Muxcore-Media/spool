@@ -1,17 +1,13 @@
 {
   "name": "playback-plus-postgres",
   "description": "Playback parity stack with PostgreSQL/Timescale storage: playback-plus modules plus database-postgres and optional cache-redis. Set PLAYBACK_MONITOR_DATABASE_URL (or DATABASE_URL) and optionally PLAYBACK_MONITOR_TIMESCALE=1 for session hypertable.",
-  "version": "0.1.0",
+  "version": "2.4.78",
   "modules": [
-    {
-      "repo": "https://github.com/Muxcore-Media/playback-contract",
-      "version": "v0.1.0",
-      "required": true
-    },
     {
       "repo": "https://github.com/Muxcore-Media/playback-monitor",
       "version": "v0.1.0",
-      "required": true
+      "required": true,
+      "checksum": "sha256:d5e53093c5be495f3db95d978508d1c09f8912ec833841d6a485a09a22ea5ba7"
     },
     {
       "repo": "https://github.com/Muxcore-Media/playback-guard",
@@ -20,7 +16,7 @@
     },
     {
       "repo": "https://github.com/Muxcore-Media/jellyfin",
-      "version": "v0.3.0",
+      "version": "v0.2.4",
       "required": false
     },
     {
@@ -35,18 +31,20 @@
     },
     {
       "repo": "https://github.com/Muxcore-Media/notification-apprise",
-      "version": "v0.1.0",
+      "version": "v0.1.5",
       "required": false
     },
     {
       "repo": "https://github.com/Muxcore-Media/database-postgres",
-      "version": "v0.1.0",
-      "required": true
+      "version": "v0.1.2",
+      "required": true,
+      "checksum": "sha256:414d571837839a86144157449dae987d86a4f828c0503cbe7963dcf21b6a34db"
     },
     {
       "repo": "https://github.com/Muxcore-Media/cache-redis",
       "version": "v0.1.5",
-      "required": false
+      "required": false,
+      "checksum": "sha256:7d5ab2288df667cb80c98c572064d2b49e20ce2b63cbfd94f98290b0f1b02e06"
     }
   ]
 }
