@@ -1,49 +1,49 @@
 {
   "name": "minimal",
   "description": "Bare essentials: admin UI, REST API, local auth, SQLite database, encryption, secrets, and health monitoring.",
-  "version": "2.4.77",
+  "version": "2.4.78",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
       "version": "v0.1.10",
       "required": true,
-      "checksum": "sha256:6c53948f5a03fb8be2e4bce1cf4726bf06708b29d2af7c7e350e9394199cbb17"
+      "checksum": "sha256:35dc6c6638e367748d7ea8b2cb7b305fcad9cedb00fafaf8dbe1d4dade2959dd"
     },
     {
       "repo": "https://github.com/Muxcore-Media/api-rest",
       "version": "v0.1.7",
       "required": true,
-      "checksum": "sha256:9dbb05c9d13f90afaef1de51b9a430e83cbf06601b52df3fbb30001ec1bdb770"
+      "checksum": "sha256:c8027628b36839cf4acf458e1d26f9d1e2e61596068532e7a1fe634b4a204b0e"
     },
     {
       "repo": "https://github.com/Muxcore-Media/auth-local",
-      "version": "v0.1.5",
+      "version": "v0.1.7",
       "required": true,
-      "checksum": "sha256:fc70f8d8bfc83e9a24315a5b3505a0a66f0dbc976626d677d35e301d7d394b81"
+      "checksum": "sha256:bc0d04e2e8e2f1c787eeec1bd940a1b5db31f67b7dae79960f3b266353ea0fa8"
     },
     {
       "repo": "https://github.com/Muxcore-Media/database-sqlite",
       "version": "v0.1.5",
       "required": true,
-      "checksum": "sha256:67266beee44539dbb41f161d39665c4ba4741b03c10a4b7ce3a9d3162e65b5b0"
+      "checksum": "sha256:07047d50c290691555ddf38a23e911ba68afb437f493a3ccea09527297a8dd20"
     },
     {
       "repo": "https://github.com/Muxcore-Media/encryption-aesgcm",
       "version": "v0.2.6",
       "required": true,
-      "checksum": "sha256:3a754b2e8efafb47fd686c0171a57f0586bf260812e707f3c199bb9e91fdf5ef"
+      "checksum": "sha256:f2313c4c640c98cc85f4af52226135d488331a0be1c8c42e47308357e491d83f"
     },
     {
       "repo": "https://github.com/Muxcore-Media/secrets-file",
       "version": "v0.1.6",
       "required": true,
-      "checksum": "sha256:129fe1decc0050f2e77006a40677f233f3197944d2f52ec63ba3d4d99eeb3b10"
+      "checksum": "sha256:ae3a7435ad4ec2847db7cd2a89c6cbeb65176af19925e68ac028cc4cca2006ed"
     },
     {
       "repo": "https://github.com/Muxcore-Media/health-monitor",
       "version": "v0.1.5",
       "required": true,
-      "checksum": "sha256:7cc8bf9daa706d9252a9031fc59818a772c8b3e79ef0a8c162fa4db5b11d1646"
+      "checksum": "sha256:f0143e49569cf2defb7961ce6af7f140846b077c5f4fe7646b05881ded0c1811"
     }
   ]
 }

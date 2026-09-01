@@ -1,12 +1,13 @@
 {
   "name": "workflow",
   "description": "Optional workflow engine: workflow-tapestry (DAG runs). Not required for media MVP — opt in with --tag workflow. Pins match catalog.json.",
-  "version": "2.4.77",
+  "version": "2.4.78",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/workflow-tapestry",
       "version": "v0.1.6",
-      "required": true
+      "required": true,
+      "checksum": "sha256:4ab308ec64e86bf77de138101b2b661fa756283e040f2a9b2f488ece34be61f1"
     }
   ]
 }

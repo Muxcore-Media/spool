@@ -1,17 +1,19 @@
 {
   "name": "acquisition",
   "description": "Fixture-first library ingest: media scanner, root-folder catalog, and optional list sync. No live indexer or pirate-site modules — pair with DOWNLOADER_ENGINE=fixture for offline demos.",
-  "version": "2.4.77",
+  "version": "2.4.78",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/media-scanner",
       "version": "v0.1.9",
-      "required": true
+      "required": true,
+      "checksum": "sha256:29c9ba2df13a8dfe45bc4232fb194fd352296a9c875252acf76a528dfd5270f4"
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-root-folders",
       "version": "v0.1.6",
-      "required": true
+      "required": true,
+      "checksum": "sha256:9393a78eae57069427d861578480287d006e0ce375e3afde8f92b6b0d72a935d"
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-list-sync",

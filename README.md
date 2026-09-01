@@ -33,16 +33,20 @@ muxcored --tag library-plus
 
 | Tag | Description |
 |-----|-------------|
-| `default` | Admin UI, REST API, local auth, SQLite, **cache-local**, call/publish policy defaults, encryption, secrets, health monitoring, rate limiting, cron scheduler, tapestry workflow |
+| `default` | Admin UI, REST API, local auth, SQLite, **cache-local**, call/publish policy defaults, encryption, secrets, health monitoring, rate limiting, cron scheduler, durable **userdata-local**, tapestry workflow |
 | `minimal` | Bare essentials: admin UI, REST API, local auth, SQLite, encryption, secrets, health monitoring |
-| `media` | TMDB metadata, movie/TV libraries, automation, call/publish policies, scanner, roots, Jellyfin |
+| `media` | TMDB metadata, movie/TV libraries, automation, call/publish policies, scanner, roots, Jellyfin, **userdata-local**, optional Arr pipeline peers (custom formats, rename, ffprobe, subtitles) |
 | `acquisition` | Fixture-first ingest: scanner, root folders, optional list sync — **no** Pirate Bay / Torznab pin |
 | `library-plus` | Optional: `media-music` + `media-books` (required), `media-comics` + `media-audiobooks` (optional) — not part of `default`/`media` |
 | `workflow` | Optional: `workflow-tapestry` DAG engine — also listed optional on `default`; opt in with `--tag workflow` |
 | `cache-redis` | Optional: swap to [`cache-redis`](https://github.com/Muxcore-Media/cache-redis) (shared Redis) — **not** default; do not combine with `cache-local` |
 | `secrets-vault` | Optional: swap to [`secrets-vault`](https://github.com/Muxcore-Media/secrets-vault) (Vault/OpenBao / cloud mocks for CI) — **not** default; do not combine with `secrets-file` |
+| `playback-plus` | Tautulli / Tracearr parity: `playback-monitor`, optional `playback-guard`, Jellyfin/Plex/Emby bridges, optional `notification-apprise` |
+| `playback-plus-postgres` | Same as `playback-plus` with required `database-postgres` and optional `cache-redis` for Timescale session storage |
 
 Every module entry in a tag pins an explicit published semver (`vX.Y.Z`) that must match `catalog.json`. Floating `latest` is rejected by validation.
+
+**Required modules must include a SHA-256 checksum** (`"checksum": "sha256:…"`) on each tag entry. Core `ResolveTagModule` refuses to load required pins without one — e.g. `muxcored --tag media` is unloadable until checksums are populated. Run `_mvp/scripts/populate-spool-checksums.sh spool/tags/<name>.json` after changing pins (uses local sibling checkouts when present).
 
 `worker-pool-memory` remains in `catalog.json` but is **deprecated** (prefer core’s built-in worker pool).
 
@@ -76,6 +80,7 @@ muxcored --tag library-plus
 | [`media-books`](https://github.com/Muxcore-Media/media-books) | `v0.1.0` (catalog) | required |
 | [`media-comics`](https://github.com/Muxcore-Media/media-comics) | `v0.1.0` (catalog) | optional (`required: false`) |
 | [`media-audiobooks`](https://github.com/Muxcore-Media/media-audiobooks) | `v0.1.0` (catalog) | optional (`required: false`) |
+| [`metadata-musicbrainz`](https://github.com/Muxcore-Media/metadata-musicbrainz) | `v0.1.0` (catalog) | optional (`required: false`) |
 
 Pins are the published catalog semver tags. For MuxCore monorepo / workspace demos, you may load the sibling checkouts under `media-music/`, `media-books/`, `media-comics/`, and `media-audiobooks/` at those same versions instead of fetching GitHub release artifacts — keep pin strings aligned with `catalog.json` so `scripts/validate.py` stays green.
 
@@ -107,12 +112,29 @@ muxcored --tag secrets-vault
 
 Do **not** combine with `secrets-file` in the same mesh. Local OpenBao Docker smoke lives in the `secrets-vault` repo (`deploy/run-openbao-smoke.sh`).
 
+### Optional `playback-plus`
+
+Tautulli / Tracearr-style session monitoring and guard rules:
+
+```bash
+muxcored --tag playback-plus
+```
+
+Loads [`playback-monitor`](https://github.com/Muxcore-Media/playback-monitor) (`v0.1.0`, required) plus optional Jellyfin/Plex/Emby bridges and `notification-apprise`. For PostgreSQL/Timescale session storage:
+
+```bash
+muxcored --tag playback-plus-postgres
+```
+
+Adds required [`database-postgres`](https://github.com/Muxcore-Media/database-postgres) (`v0.1.2`) and optional `cache-redis`. Set `PLAYBACK_MONITOR_DATABASE_URL` (or `DATABASE_URL`); set `PLAYBACK_MONITOR_TIMESCALE=1` for hypertable mode.
+
 ### Schema validation
 
-`scripts/validate.py` checks `catalog.json` and `tags/*.json` (required fields, unique repos, semver pins matching the catalog, and no live indexer peers in curated tags). CI runs it on **self-hosted** runners:
+`scripts/validate.py` checks `catalog.json` and `tags/*.json` (required fields, unique repos, semver pins matching the catalog, SHA-256 checksums on required modules, checksum consistency across tags, and no live indexer peers in curated tags). Origin CI runs it on the vault **native** Forgejo runner (`.forgejo/workflows/ci.yml`):
 
 ```bash
 SKIP_REMOTE=1 python3 scripts/validate.py
+python3 -m unittest scripts/validate_test.py -v
 ```
 
 Omit `SKIP_REMOTE` (or leave it unset) to also warn when catalog pins are missing as GitHub release tags.
@@ -148,7 +170,7 @@ Tags live in `tags/<name>.json`:
 }
 ```
 
-- `required: true` — core refuses to start without this module
+- `required: true` — core refuses to start without this module (must include `checksum`)
 - `required: false` — core starts without it but logs a warning
 
 ## For Third-Party Spools

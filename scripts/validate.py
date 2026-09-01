@@ -14,6 +14,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SEMVER_TAG = re.compile(r"^v\d+\.\d+\.\d+")
+CHECKSUM = re.compile(r"^sha256:[0-9a-f]{64}$")
+FORBIDDEN_INDEXERS = ("indexer-piratebay", "indexer-torznab")
 
 
 def fail(msg: str) -> None:
@@ -84,6 +86,54 @@ def check_tag(path: Path, catalog_by_repo: dict[str, str], catalog_version: str)
             )
         if "required" in m and not isinstance(m["required"], bool):
             fail(f"{path.name}: required must be bool")
+        check_forbidden_indexers(path.name, m)
+        check_required_checksum(path.name, m)
+
+
+def check_forbidden_indexers(tag_name: str, module: dict) -> None:
+    slug = module["repo"].rstrip("/").rsplit("/", 1)[-1]
+    if slug in FORBIDDEN_INDEXERS:
+        fail(
+            f"{tag_name}: curated tag must not list live indexer {slug!r} "
+            f"({module['repo']}@{module['version']})"
+        )
+
+
+def check_required_checksum(tag_name: str, module: dict) -> None:
+    if module.get("required") is not True:
+        return
+    checksum = module.get("checksum", "")
+    if not checksum:
+        slug = module["repo"].rstrip("/").rsplit("/", 1)[-1]
+        fail(
+            f"{tag_name}: required module {slug}@{module['version']} "
+            "missing checksum (core ResolveTagModule refuses unloadable pins)"
+        )
+    if not CHECKSUM.match(checksum):
+        slug = module["repo"].rstrip("/").rsplit("/", 1)[-1]
+        fail(f"{tag_name}: {slug} checksum {checksum!r} must match sha256:<hex>")
+
+
+def check_checksum_consistency(tag_paths: list[Path]) -> None:
+    """Same repo@version must carry the same checksum across all tags."""
+    seen: dict[tuple[str, str], tuple[str, str]] = {}
+    for path in tag_paths:
+        tag = load(path)
+        for m in tag.get("modules", []):
+            key = (m["repo"], m["version"])
+            checksum = m.get("checksum", "")
+            if not checksum:
+                continue
+            if key in seen:
+                prev_tag, prev_sum = seen[key]
+                if prev_sum != checksum:
+                    slug = m["repo"].rstrip("/").rsplit("/", 1)[-1]
+                    fail(
+                        f"checksum mismatch for {slug}@{m['version']}: "
+                        f"{prev_tag} has {prev_sum!r}, {path.name} has {checksum!r}"
+                    )
+            else:
+                seen[key] = (path.name, checksum)
 
 
 def tag_exists(slug: str, tag: str, token: str) -> bool | None:
@@ -159,16 +209,23 @@ def check_remote_tags(mods: list[dict]) -> None:
         print("remote tags OK")
 
 
-def main() -> None:
-    cat = load(ROOT / "catalog.json")
+def validate(root: Path | None = None) -> None:
+    base = root or ROOT
+    cat = load(base / "catalog.json")
     mods = check_catalog(cat)
     catalog_by_repo = {m["repo"]: m["version"] for m in mods}
-    for path in sorted((ROOT / "tags").glob("*.json")):
+    tag_paths = sorted((base / "tags").glob("*.json"))
+    for path in tag_paths:
         check_tag(path, catalog_by_repo, cat["version"])
         print(f"OK {path.name}")
+    check_checksum_consistency(tag_paths)
     print(f"OK catalog.json ({len(mods)} modules)")
     check_remote_tags(mods)
     print("validate OK")
+
+
+def main() -> None:
+    validate()
 
 
 if __name__ == "__main__":
