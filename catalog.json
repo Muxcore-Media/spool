@@ -1,413 +1,413 @@
 {
   "name": "MuxCore Official Spool",
   "description": "Official modules maintained by the MuxCore team. All modules are owned by the Muxcore-Media GitHub organization.",
-  "version": "2.5.0",
+  "version": "2.6.0",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/admin-ui",
       "name": "admin-ui",
-      "version": "v0.1.14",
+      "version": "v0.1.17",
       "description": "Admin UI; Settings discovery via settings capability."
     },
     {
       "repo": "https://github.com/Muxcore-Media/api-rest",
       "name": "api-rest",
-      "version": "v0.1.9",
+      "version": "v0.1.10",
       "description": "REST API gateway + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/auth-local",
       "name": "auth-local",
-      "version": "v0.1.14",
+      "version": "v0.1.17",
       "description": "Local auth + invite links + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/auth-oidc",
       "name": "auth-oidc",
-      "version": "v0.1.5",
+      "version": "v0.1.7",
       "description": "OIDC AuthProvider/Authorizer/Identity + SettingsProvider."
     },
     {
       "repo": "https://github.com/Muxcore-Media/backup-local",
       "name": "backup-local",
-      "version": "v0.1.4",
+      "version": "v0.1.6",
       "description": "Local backup + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/cache-local",
       "name": "cache-local",
-      "version": "v0.1.2",
+      "version": "v0.1.3",
       "description": "In-memory CacheLayer + SettingsProvider (default_ttl)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/cache-redis",
       "name": "cache-redis",
-      "version": "v0.1.6",
+      "version": "v0.1.7",
       "description": "Redis cache + SettingsProvider; optional spool tag cache-redis (not default)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/call-policy-default",
       "name": "call-policy-default",
-      "version": "v0.3.6",
+      "version": "v0.3.7",
       "description": "Call policy + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/circuitbreaker-simple",
       "name": "circuitbreaker-simple",
-      "version": "v0.1.5",
+      "version": "v0.1.6",
       "description": "Circuit breaker + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/config-watcher",
       "name": "config-watcher",
-      "version": "v0.1.3",
+      "version": "v0.1.4",
       "description": "config.watcher + SettingsProvider (stream_buffer)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/data-redaction-pattern",
       "name": "data-redaction-pattern",
-      "version": "v0.1.6",
+      "version": "v0.1.7",
       "description": "Data redaction + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/database-postgres",
       "name": "database-postgres",
-      "version": "v0.1.3",
+      "version": "v0.1.4",
       "description": "Postgres DatabaseProvider + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/database-sqlite",
       "name": "database-sqlite",
-      "version": "v0.1.6",
+      "version": "v0.1.7",
       "description": "SQLite DatabaseProvider + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/distributed-lock-sqlite",
       "name": "distributed-lock-sqlite",
-      "version": "v0.1.4",
-      "description": "SQLite lock provider (single-node; see module COMPATIBILITY); SettingsProvider; core ≥0.5.0."
+      "version": "v0.1.5",
+      "description": "SQLite lock provider (single-node; see module COMPATIBILITY); SettingsProvider; core \u22650.5.0."
     },
     {
       "repo": "https://github.com/Muxcore-Media/downloader-debrid",
       "name": "downloader-debrid",
-      "version": "v0.1.3",
+      "version": "v0.1.4",
       "description": "Real-Debrid/AllDebrid unrestrict bridge + SettingsProvider (optional peer)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/downloader-sabnzbd",
       "name": "downloader-sabnzbd",
-      "version": "v0.1.2",
+      "version": "v0.1.3",
       "description": "SABnzbd HTTP API bridge for NZB/usenet downloads + SettingsProvider."
     },
     {
       "repo": "https://github.com/Muxcore-Media/downloader-qbittorrent",
       "name": "downloader-qbittorrent",
-      "version": "v0.1.1",
+      "version": "v0.1.2",
       "description": "qBittorrent WebUI peer downloader (fixture-gated CI; live WebUI opt-in)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/emby",
       "name": "emby",
-      "version": "v0.1.2",
-      "description": "Emby bridge — session poll, plugin SSE ingest, and playback mesh events (Tracearr parity)."
+      "version": "v0.1.3",
+      "description": "Emby bridge \u2014 session poll, plugin SSE ingest, and playback mesh events (Tracearr parity)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/encryption-aesgcm",
       "name": "encryption-aesgcm",
-      "version": "v0.2.8",
+      "version": "v0.2.9",
       "description": "AES-GCM encryption + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/executor-shell",
       "name": "executor-shell",
-      "version": "v0.1.6",
+      "version": "v0.1.7",
       "description": "Shell executor + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/feature-flags-file",
       "name": "feature-flags-file",
-      "version": "v0.1.4",
+      "version": "v0.1.5",
       "description": "Feature flags file + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/health-monitor",
       "name": "health-monitor",
-      "version": "v0.1.6",
+      "version": "v0.1.8",
       "description": "Health monitor + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/input-validate-jsonschema",
       "name": "input-validate-jsonschema",
-      "version": "v0.1.4",
+      "version": "v0.1.5",
       "description": "JSON Schema validator + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/jellyfin",
       "name": "jellyfin",
-      "version": "v0.3.1"
+      "version": "v0.3.3"
     },
     {
       "repo": "https://github.com/Muxcore-Media/logging-file",
       "name": "logging-file",
-      "version": "v0.1.3",
+      "version": "v0.1.4",
       "description": "File logging + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-automation",
       "name": "media-automation",
-      "version": "v0.1.46"
+      "version": "v0.1.49"
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-audiobooks",
       "name": "media-audiobooks",
-      "version": "v0.2.1",
+      "version": "v0.2.2",
       "description": "Audiobook library manager scaffold + SettingsProvider (optional peer)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-books",
       "name": "media-books",
-      "version": "v0.3.1",
+      "version": "v0.3.2",
       "description": "Readarr-class book library manager scaffold + SettingsProvider (optional peer)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-comics",
       "name": "media-comics",
-      "version": "v0.2.1",
+      "version": "v0.2.2",
       "description": "Manga/comic series+issue library manager scaffold + SettingsProvider (optional peer)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-custom-formats",
       "name": "media-custom-formats",
-      "version": "v0.1.12",
+      "version": "v0.1.13",
       "description": "Custom formats scoring + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-dlna",
       "name": "media-dlna",
-      "version": "v0.1.1",
+      "version": "v0.1.2",
       "description": "DLNA/UPnP media server exposing MuxCore library paths to TVs and renderers."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-ffprobe",
       "name": "media-ffprobe",
-      "version": "v0.1.10",
+      "version": "v0.1.11",
       "description": "ffprobe analyzer + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-graph",
       "name": "media-graph",
-      "version": "v0.1.3",
+      "version": "v0.1.4",
       "description": "Unified media graph with SQLite persistence, same-title auto-link, library ingest + SettingsProvider (optional peer)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-intro-outro",
       "name": "media-intro-outro",
-      "version": "v0.2.0",
+      "version": "v0.2.1",
       "description": "Intro/outro skip segment detection scaffold + SettingsProvider (optional peer)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-list-sync",
       "name": "media-list-sync",
-      "version": "v0.1.10",
+      "version": "v0.1.11",
       "description": "Import list sync + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-movies",
       "name": "media-movies",
-      "version": "v0.1.15",
+      "version": "v0.1.18",
       "description": "Movie library + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-music",
       "name": "media-music",
-      "version": "v0.3.0",
+      "version": "v0.3.1",
       "description": "Lidarr-class music library manager scaffold + SettingsProvider (optional peer)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-rename",
       "name": "media-rename",
-      "version": "v0.2.8",
+      "version": "v0.2.9",
       "description": "Renamer + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-root-folders",
       "name": "media-root-folders",
-      "version": "v0.1.8",
+      "version": "v0.1.9",
       "description": "Root folders + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-scanner",
       "name": "media-scanner",
-      "version": "v0.1.27",
+      "version": "v0.1.30",
       "description": "Library scanner + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-subtitles",
       "name": "media-subtitles",
-      "version": "v0.5.1",
+      "version": "v0.5.2",
       "description": "Subtitles + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-tagging",
       "name": "media-tagging",
-      "version": "v0.2.1",
+      "version": "v0.2.2",
       "description": "Content tagging + rule-based classification (:9740/:9741) + SettingsProvider (optional peer)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-transcoder",
       "name": "media-transcoder",
-      "version": "v0.3.8",
+      "version": "v0.3.9",
       "description": "FFmpeg transcoder + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-transcoder-pool",
       "name": "media-transcoder-pool",
-      "version": "v0.2.1",
+      "version": "v0.2.3",
       "description": "Distributed transcoding pool coordinator (GPU/CPU workers) + SettingsProvider (optional peer)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-tvshows",
       "name": "media-tvshows",
-      "version": "v0.1.13",
+      "version": "v0.1.16",
       "description": "TV library + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/metadata-musicbrainz",
       "name": "metadata-musicbrainz",
-      "version": "v0.1.0",
+      "version": "v0.1.1",
       "description": "MusicBrainz metadata provider for music artists and release groups."
     },
     {
       "repo": "https://github.com/Muxcore-Media/metadata-tmdb",
       "name": "metadata-tmdb",
-      "version": "v0.1.6"
+      "version": "v0.1.7"
     },
     {
       "repo": "https://github.com/Muxcore-Media/metrics-prometheus",
       "name": "metrics-prometheus",
-      "version": "v0.1.2",
+      "version": "v0.1.3",
       "description": "Prometheus metrics exporter + SettingsProvider (metrics_path)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/notification-apprise",
       "name": "notification-apprise",
-      "version": "v0.1.6",
+      "version": "v0.1.7",
       "description": "Apprise notifications + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/notification-default",
       "name": "notification-default",
-      "version": "v0.1.8",
+      "version": "v0.1.9",
       "description": "Notification channels + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/playback-guard",
       "name": "playback-guard",
-      "version": "v0.1.0",
+      "version": "v0.1.1",
       "description": "Sharing detection, trust scores, and session guard rules (Tracearr parity)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/playback-monitor",
       "name": "playback-monitor",
-      "version": "v0.1.2",
+      "version": "v0.1.3",
       "description": "Session history, live activity, and playback analytics (Tautulli / Tracearr core)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/plex",
       "name": "plex",
-      "version": "v0.1.2",
-      "description": "Plex bridge — session poll and playback mesh events for playback-monitor (Tautulli / Tracearr parity)."
+      "version": "v0.1.3",
+      "description": "Plex bridge \u2014 session poll and playback mesh events for playback-monitor (Tautulli / Tracearr parity)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/publish-policy-default",
       "name": "publish-policy-default",
-      "version": "v0.2.3",
+      "version": "v0.2.4",
       "description": "Publish policy + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/ratelimit-tokenbucket",
       "name": "ratelimit-tokenbucket",
-      "version": "v0.1.3",
+      "version": "v0.1.4",
       "description": "Token-bucket rate limit + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/request-media",
       "name": "request-media",
-      "version": "v0.3.2",
+      "version": "v0.3.5",
       "description": "Media requests + approval ACL + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/userdata-local",
       "name": "userdata-local",
-      "version": "v0.1.0",
+      "version": "v0.1.2",
       "description": "Durable per-user progress/favorites/prefs/queue (household userdata)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/scheduler-cron",
       "name": "scheduler-cron",
-      "version": "v0.1.6",
+      "version": "v0.1.8",
       "description": "Cron scheduler + SettingsProvider (timezone/store_path/catch_up)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/secrets-file",
       "name": "secrets-file",
-      "version": "v0.1.7",
+      "version": "v0.1.8",
       "description": "Secrets file store + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/secrets-vault",
       "name": "secrets-vault",
-      "version": "v0.1.2",
+      "version": "v0.1.3",
       "description": "External secrets backends + SettingsProvider (backend/prefix)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/serialization-safe",
       "name": "serialization-safe",
-      "version": "v0.1.3",
-      "description": "JSON ↔ msgpack Convert + SettingsProvider (max_payload_bytes)."
+      "version": "v0.1.4",
+      "description": "JSON \u2194 msgpack Convert + SettingsProvider (max_payload_bytes)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/spool-resolver-http",
       "name": "spool-resolver-http",
-      "version": "v0.1.5",
+      "version": "v0.1.6",
       "description": "HTTP spool resolver + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/storage-ceph",
       "name": "storage-ceph",
-      "version": "v0.2.1",
+      "version": "v0.2.2",
       "description": "Ceph/Rook RGW StorageProvider + SettingsProvider (optional peer)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/storage-overlay",
       "name": "storage-overlay",
-      "version": "v0.1.2",
+      "version": "v0.1.3",
       "description": "Storage overlay: encryption, compression, content-hash dedup + SettingsProvider (optional peer)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/storage-s3",
       "name": "storage-s3",
-      "version": "v0.1.2",
+      "version": "v0.1.3",
       "description": "S3/MinIO StorageProvider + SettingsProvider (optional peer)."
     },
     {
       "repo": "https://github.com/Muxcore-Media/tracing-otlp",
       "name": "tracing-otlp",
-      "version": "v0.1.5",
+      "version": "v0.1.6",
       "description": "OTLP tracing + SettingsProvider; advertises settings."
     },
     {
       "repo": "https://github.com/Muxcore-Media/worker-pool-memory",
       "name": "worker-pool-memory",
-      "version": "v0.1.1",
+      "version": "v0.1.2",
       "deprecated": true,
       "description": "Deprecated: prefer core built-in worker pool. Kept for compatibility only."
     },
     {
       "repo": "https://github.com/Muxcore-Media/workflow-tapestry",
       "name": "workflow-tapestry",
-      "version": "v0.1.8",
-      "description": "Workflow engine + SettingsProvider; optional tag workflow; core ≥0.5.0."
+      "version": "v0.1.9",
+      "description": "Workflow engine + SettingsProvider; optional tag workflow; core \u22650.5.0."
     }
   ]
 }

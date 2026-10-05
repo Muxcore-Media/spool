@@ -1,13 +1,13 @@
 {
   "name": "cache-redis",
   "description": "Optional Redis cache swap: cache-redis. Not part of default/minimal — those keep cache-local. Opt in with --tag cache-redis and do not run cache-local in the same mesh (one cache capability).",
-  "version": "2.5.0",
+  "version": "2.6.0",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/cache-redis",
-      "version": "v0.1.6",
+      "version": "v0.1.7",
       "required": true,
-      "checksum": "sha256:a7b43febef81a5dd8753422ba06ad4048cf314e3f0204cb937c7298f4802976c"
+      "checksum": "sha256:30a280aa703d428ff5151802353bc83ec43e724d772d90b01b28702ecf3ba73c"
     }
   ]
 }

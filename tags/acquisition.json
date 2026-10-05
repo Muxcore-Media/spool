@@ -1,25 +1,25 @@
 {
   "name": "acquisition",
   "description": "Fixture-first library ingest: media scanner, root-folder catalog, and optional list sync. No live indexer or pirate-site modules — pair with DOWNLOADER_ENGINE=fixture for offline demos.",
-  "version": "2.5.0",
+  "version": "2.6.0",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/media-scanner",
-      "version": "v0.1.27",
+      "version": "v0.1.30",
       "required": true,
-      "checksum": "sha256:b741fe532c2c19c8aacf63392c1195781b898078408311d53d92332dbc1a520b"
+      "checksum": "sha256:60b1968dff193672eeaaea37d1c1d655ca8be37deb69717102250cde55345a76"
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-root-folders",
-      "version": "v0.1.8",
+      "version": "v0.1.9",
       "required": true,
-      "checksum": "sha256:1a00011894a33ef5491a27beedd73b431a1930bd4b4a8cb4415fc0289f6fc885"
+      "checksum": "sha256:232f4bd41ee3e357f38e8ae20766d5c8038b20b2739fd5411ad5709a841847dc"
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-list-sync",
-      "version": "v0.1.10",
+      "version": "v0.1.11",
       "required": false,
-      "checksum": "sha256:1811dea26229facd5506fe23244ebcde2b8d9a08b8004771b5b685e8958f3a6a"
+      "checksum": "sha256:f6b3b9ea0b70e3135c1d0902554fe0e93566a2e4f1e01894b026576ee96e181a"
     }
   ]
 }

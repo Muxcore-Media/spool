@@ -1,43 +1,43 @@
 {
   "name": "playback-plus",
   "description": "Tautulli / Tracearr parity stack: session monitoring, guard rules, and media-server bridges. Opt in with --tag playback-plus.",
-  "version": "2.5.0",
+  "version": "2.6.0",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/playback-monitor",
-      "version": "v0.1.2",
+      "version": "v0.1.3",
       "required": true,
-      "checksum": "sha256:ae568a69eb8562b887d1ff1aa01b66b85138202359c15f39ab33a78363ca2899"
+      "checksum": "sha256:313dd330761de6b2973fb3d4ecf4519d7ec5764bea65c833b07410b044f93fa0"
     },
     {
       "repo": "https://github.com/Muxcore-Media/playback-guard",
-      "version": "v0.1.0",
+      "version": "v0.1.1",
       "required": false,
-      "checksum": "sha256:008af09e0b16451a4c123122dcf7a3fa807e2acd145c03ef9bd3dd1367401b9f"
+      "checksum": "sha256:6fedb848fe76ed99471f0274cb0a3c5b8d970942342bb9334920a7d033a339c0"
     },
     {
       "repo": "https://github.com/Muxcore-Media/jellyfin",
-      "version": "v0.3.1",
+      "version": "v0.3.3",
       "required": false,
-      "checksum": "sha256:e4d75e78d8fb95ea20148071f6a7e9b69832db58e389c822d8cc5bdf21330bf6"
+      "checksum": "sha256:fa2430937a3c957d71634be63634bf6f03ee0379ea1dcb69fb2092fb24ce7578"
     },
     {
       "repo": "https://github.com/Muxcore-Media/plex",
-      "version": "v0.1.2",
+      "version": "v0.1.3",
       "required": false,
-      "checksum": "sha256:1fb012301b43e158ad99944ccd1fcefc0051d0ce41fb534e55c8be3abb5640be"
+      "checksum": "sha256:bd876d1d02b095e0b36d52113de35dcce9e60ec84f794b70c993f3402adacc4c"
     },
     {
       "repo": "https://github.com/Muxcore-Media/emby",
-      "version": "v0.1.2",
+      "version": "v0.1.3",
       "required": false,
-      "checksum": "sha256:27abb79c9d967d1b20616b6303db82fc65b6fecdd6333112aa81787f98b99dac"
+      "checksum": "sha256:b3bbeccc0a5d39181de07fc6cd2ef9caffa44c7c44d6a59189a8bdadfa4f4b8c"
     },
     {
       "repo": "https://github.com/Muxcore-Media/notification-apprise",
-      "version": "v0.1.6",
+      "version": "v0.1.7",
       "required": false,
-      "checksum": "sha256:adaa79ac51aaff32fd51befa2695882581a102e44069f78aed3bcf6b73617243"
+      "checksum": "sha256:e037f67595e338d14e4531c1ae9eefa1e2d4dcc1e01214cff3a35f7313e9f451"
     }
   ]
 }
