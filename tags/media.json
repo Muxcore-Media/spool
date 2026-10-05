@@ -1,97 +1,97 @@
 {
   "name": "media",
   "description": "Media management pipeline: metadata providers, request intake, media libraries, automation, call/publish policy defaults, scanner, root folders, Jellyfin bridge, and durable userdata. Fixture-friendly — no live indexer defaults.",
-  "version": "2.6.0",
+  "version": "2.7.0",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/call-policy-default",
-      "version": "v0.3.7",
+      "version": "v0.3.8",
       "required": true,
-      "checksum": "sha256:ef447576526699aeeeb4d8d8321749bf1d454443caab8e46317e845a53dc39b6"
+      "checksum": "sha256:cccd4cc6a71eb37896fe5d3ae5bf040555f92b822313646a48abec7ccbb3f0c7"
     },
     {
       "repo": "https://github.com/Muxcore-Media/publish-policy-default",
-      "version": "v0.2.4",
+      "version": "v0.2.5",
       "required": true,
-      "checksum": "sha256:9d3493c95e75b78683f10df7535f5cc85dfa0101831ed55734f0cfeb0f7641e3"
+      "checksum": "sha256:e9d649c120fb3c08bb7ea443ce43223cada35b90aa250c724c96c3a998db8fbe"
     },
     {
       "repo": "https://github.com/Muxcore-Media/metadata-tmdb",
-      "version": "v0.1.7",
+      "version": "v0.1.9",
       "required": true,
-      "checksum": "sha256:c3d7746dcc1325c14b93dc2626874e96498527fc86e571feb2068baa360ed7cd"
+      "checksum": "sha256:01e3f704781faad4ff3be4904e972895e0d3d3a2dfb4ddde334b98b7b6c8b4c9"
     },
     {
       "repo": "https://github.com/Muxcore-Media/request-media",
-      "version": "v0.3.5",
+      "version": "v0.3.7",
       "required": false,
-      "checksum": "sha256:af03d42cb2aac6360e1a8f89746e12f111a1d4f675b5e8238d8d56fca630723d"
+      "checksum": "sha256:6cf02e239d72120cfacb23cc2108709ee6922995c5c543c7c9a02f04cb4c609b"
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-movies",
-      "version": "v0.1.18",
+      "version": "v0.1.20",
       "required": true,
-      "checksum": "sha256:5b15ffe5cccc1a59e45ded6c15c3914e8f31f93b93432601f471e326c62082c5"
+      "checksum": "sha256:2d15fe03bae1f1b972e20016107a27c0c1bea27341a7acf521986ee48e726160"
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-tvshows",
-      "version": "v0.1.16",
+      "version": "v0.1.18",
       "required": false,
-      "checksum": "sha256:ba66269171b257dc437c714ddf71acc74fda71f30ad39588b49abf30298e336d"
+      "checksum": "sha256:aa838c652bdf0f670deff009b918e2cab2dcf677ed01564c8026f57cdde6bb78"
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-automation",
-      "version": "v0.1.49",
+      "version": "v0.1.51",
       "required": false,
-      "checksum": "sha256:ff323c6e2bd3e2c408ee5e564ab490aca1aa38e270d24e79553152827da00529"
+      "checksum": "sha256:d8b33a8508da8087e50cb4b19c9c461ae831654c5759cc36461f91986ad481d6"
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-scanner",
-      "version": "v0.1.30",
+      "version": "v0.1.32",
       "required": false,
-      "checksum": "sha256:60b1968dff193672eeaaea37d1c1d655ca8be37deb69717102250cde55345a76"
+      "checksum": "sha256:f97f3505226b49cdd9fd8914da6787092713756a421ab55c1c78c862f54abb87"
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-root-folders",
-      "version": "v0.1.9",
+      "version": "v0.1.11",
       "required": false,
-      "checksum": "sha256:232f4bd41ee3e357f38e8ae20766d5c8038b20b2739fd5411ad5709a841847dc"
+      "checksum": "sha256:5eb43f16dc653f3c903ae2e363695b66aa172d7de92a74e15ea091f72923c863"
     },
     {
       "repo": "https://github.com/Muxcore-Media/jellyfin",
-      "version": "v0.3.3",
+      "version": "v0.3.5",
       "required": false,
-      "checksum": "sha256:fa2430937a3c957d71634be63634bf6f03ee0379ea1dcb69fb2092fb24ce7578"
+      "checksum": "sha256:af37647b7b675e2f27ea317ba29e42c2c4112632014522aa50e7a9bcbf52c318"
     },
     {
       "repo": "https://github.com/Muxcore-Media/userdata-local",
-      "version": "v0.1.2",
+      "version": "v0.1.3",
       "required": true,
-      "checksum": "sha256:3dd7b32d49a99eb4559465ea904272053a207b17fe1f10d8e3f770285006e50e"
+      "checksum": "sha256:009ca3a3cf39aed08b41c8e185fe6ac91fc0260b92ab42d9b6b589b3863e61fb"
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-custom-formats",
-      "version": "v0.1.13",
+      "version": "v0.1.15",
       "required": false,
-      "checksum": "sha256:068640ef58ead0e519d15eab95a33a874b0abbb56cd2a2a2b98434594e07f74e"
+      "checksum": "sha256:b52a7aaa599ef82da606c2f0d9ce26b94653721b815d3e5097c01b661526a8a1"
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-rename",
-      "version": "v0.2.9",
+      "version": "v0.2.11",
       "required": false,
-      "checksum": "sha256:dec592cd1c1b5589a1c38720b6b369069895e9a1bb3611774f0790065ef9ff85"
+      "checksum": "sha256:09bcc53deaf7614d2403efd1b90f056fddde85f9d523d40bad4a4d41fda52f14"
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-ffprobe",
-      "version": "v0.1.11",
+      "version": "v0.1.13",
       "required": false,
-      "checksum": "sha256:5b25e72faef35522bc2c7d9f18dffb1f0302a67cc40d8ffb9acff251fe859e91"
+      "checksum": "sha256:4433fa0fda3196d4f81fa5b7c58f71082d5f3d139bea4f813f85eaba25c0ae31"
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-subtitles",
-      "version": "v0.5.2",
+      "version": "v0.5.4",
       "required": false,
-      "checksum": "sha256:c453b7c913fa393f6b45911327ba42c9937aee6b8e56733010834c996967d780"
+      "checksum": "sha256:f21b57d08de8e569f96d11ff69b5e4a4fceabf55ce19411775f675ee5ba216d4"
     }
   ]
 }

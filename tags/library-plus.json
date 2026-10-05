@@ -1,37 +1,37 @@
 {
   "name": "library-plus",
   "description": "Optional library expansion beyond movies/TV: music and books (required), plus comics and audiobooks when available. Not part of default/media — opt in with --tag library-plus. Pins match catalog.json published semver; for monorepo demos, load sibling workspace builds at the same versions.",
-  "version": "2.6.0",
+  "version": "2.7.0",
   "modules": [
     {
       "repo": "https://github.com/Muxcore-Media/media-music",
-      "version": "v0.3.1",
+      "version": "v0.3.2",
       "required": true,
-      "checksum": "sha256:505bcb8c70ba3313f4770ffd3ff1227fd93c8916fab21694ffe2e5b5e9aefafb"
+      "checksum": "sha256:a40ee2042293431954217499713dd7aa694da5b99f43a85c5cb8d4bce26062d4"
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-books",
-      "version": "v0.3.2",
+      "version": "v0.3.3",
       "required": true,
-      "checksum": "sha256:4397fc673c65c2083367ceb91f36c0fec93a0bded3bc7f75d8172bb83d5aa43b"
+      "checksum": "sha256:9cb9aad456222f756b20882b8a35b83c7e286b91218fc3ccf1c6b8a5c41f1e6d"
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-comics",
-      "version": "v0.2.2",
+      "version": "v0.2.3",
       "required": false,
-      "checksum": "sha256:c4a60e7e4792f19e7ac947a54c083f14aec83a4211c2d6034f9ef85781e9c806"
+      "checksum": "sha256:c6d506da741dc26b8abeede1fd9563611c97a0d1516064f89788d9bd73dccc34"
     },
     {
       "repo": "https://github.com/Muxcore-Media/media-audiobooks",
-      "version": "v0.2.2",
+      "version": "v0.2.3",
       "required": false,
-      "checksum": "sha256:3ce9a68361f800a6845b2dba9c7017a6ae03926dab419a946ae0adf70cd20610"
+      "checksum": "sha256:f7c439bba94e666c3a4b2b859a2cd84cb98e78706280e66b20968cc4971f9b49"
     },
     {
       "repo": "https://github.com/Muxcore-Media/metadata-musicbrainz",
-      "version": "v0.1.1",
+      "version": "v0.1.2",
       "required": false,
-      "checksum": "sha256:9f3aaf807a098634ae52def3a2a20f2a3549aa320c8f61d9fba16ef704dc67ac"
+      "checksum": "sha256:870f6dbf0554dbde51f5037017da2ab0f2be3a548fa2f0a9567aec6cc0c21d97"
     }
   ]
 }
