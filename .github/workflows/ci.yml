@@ -7,11 +7,9 @@ on:
 
 jobs:
   validate:
-    runs-on: self-hosted
+    runs-on: ubuntu-latest
     steps:
-      - uses: Muxcore-Media/mvp/.github/actions/checkout-mirror@main
-        with:
-          token: ${{ secrets.MUXCORE_CI_TOKEN || github.token }}
+      - uses: actions/checkout@v5
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

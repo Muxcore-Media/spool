@@ -130,7 +130,7 @@ Adds required [`database-postgres`](https://github.com/Muxcore-Media/database-po
 
 ### Schema validation
 
-`scripts/validate.py` checks `catalog.json` and `tags/*.json` (required fields, unique repos, semver pins matching the catalog, SHA-256 checksums on required modules, checksum consistency across tags, and no live indexer peers in curated tags). Origin CI runs it on the vault **native** Forgejo runner (`.forgejo/workflows/ci.yml`):
+`scripts/validate.py` checks `catalog.json` and `tags/*.json` (required fields, unique repos, semver pins matching the catalog, SHA-256 checksums on required modules, checksum consistency across tags, and no live indexer peers in curated tags). CI runs it via GitHub Actions (`.github/workflows/ci.yml`):
 
 ```bash
 SKIP_REMOTE=1 python3 scripts/validate.py

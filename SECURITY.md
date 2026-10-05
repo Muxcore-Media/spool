@@ -4,9 +4,7 @@
 
 **Do not open a public issue.** Disclose security vulnerabilities privately:
 
-1. **Forgejo origin (preferred):** open a private security advisory at
-   [git.zem.systems/muxcore/spool](https://git.zem.systems/muxcore/spool) → **Security** → **New advisory**
-2. **GitHub mirror:** [Security Advisories](https://github.com/Muxcore-Media/spool/security/advisories) → **New draft security advisory**
+Open a private [GitHub Security Advisory](https://github.com/Muxcore-Media/spool/security/advisories) → **New draft security advisory**
 
 Fill in the affected versions, severity, and a clear description with reproduction steps.
 
@@ -39,7 +37,7 @@ keep you informed of progress and coordinate a disclosure timeline.
 
 ## Disclosure Policy
 
-1. Reporter submits a private report via Forgejo or GitHub Security Advisories
+1. Reporter submits a private report via GitHub Security Advisories
 2. Maintainers triage within 72 hours and assign a severity
 3. A fix is developed in a private fork; the reporter is credited (with permission) in the advisory
 4. A GitHub Security Advisory is published in coordination with the fix release
