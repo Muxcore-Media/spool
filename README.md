@@ -46,7 +46,7 @@ muxcored --tag library-plus
 
 Every module entry in a tag pins an explicit published semver (`vX.Y.Z`) that must match `catalog.json`. Floating `latest` is rejected by validation.
 
-**Required modules must include a SHA-256 checksum** (`"checksum": "sha256:…"`) on each tag entry. Core `ResolveTagModule` refuses to load required pins without one — e.g. `muxcored --tag media` is unloadable until checksums are populated. Run `_mvp/scripts/populate-spool-checksums.sh spool/tags/<name>.json` after changing pins (uses local sibling checkouts when present).
+**Required modules must include a SHA-256 checksum** (`"checksum": "sha256:…"`) on each tag entry. Core `ResolveTagModule` refuses to load required pins without one — e.g. `muxcored --tag media` is unloadable until checksums are populated. Run `ALL_MODULES=1 _mvp/scripts/populate-spool-checksums.sh spool/tags/*.json` after changing pins. Checksums are of the canonical reproducible build of each tag (umbrella ADR-0012: fresh clone, `-trimpath -buildvcs=false`, toolchain from the module `go` line, `linux/amd64`), the same build core's resolver performs (core ≥ v0.6.5).
 
 `worker-pool-memory` remains in `catalog.json` but is **deprecated** (prefer core’s built-in worker pool).
 
